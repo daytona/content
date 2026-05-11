@@ -1,0 +1,26 @@
+<svg width="1200" height="640" viewBox="0 0 1200 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="640" fill="#0B1020"/>
+  <rect x="72" y="84" width="1056" height="472" rx="28" fill="#111A2E" stroke="#30405F" stroke-width="2"/>
+  <text x="96" y="136" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="34" font-weight="700">Provider-ready transcription in a Daytona workspace</text>
+  <text x="96" y="176" fill="#A7B3C7" font-family="Arial, sans-serif" font-size="19">A reproducible Sapat workflow keeps setup, audio extraction, provider calls, and transcript checks in one clean environment.</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="112" y="242" width="176" height="96" rx="16" fill="#1F7A8C"/>
+    <text x="139" y="282" fill="#FFFFFF" font-size="24" font-weight="700">Daytona</text>
+    <text x="139" y="313" fill="#DDF7FF" font-size="17">workspace</text>
+    <rect x="348" y="242" width="176" height="96" rx="16" fill="#7C3AED"/>
+    <text x="389" y="282" fill="#FFFFFF" font-size="24" font-weight="700">Sapat</text>
+    <text x="374" y="313" fill="#E9D5FF" font-size="17">CLI + adapter</text>
+    <rect x="584" y="242" width="176" height="96" rx="16" fill="#EAB308"/>
+    <text x="629" y="282" fill="#111827" font-size="24" font-weight="700">FFmpeg</text>
+    <text x="615" y="313" fill="#3B2F00" font-size="17">MP3 extraction</text>
+    <rect x="820" y="242" width="196" height="96" rx="16" fill="#22C55E"/>
+    <text x="858" y="282" fill="#052E16" font-size="24" font-weight="700">Providers</text>
+    <text x="850" y="313" fill="#064E3B" font-size="17">OpenAI, Groq, Azure, AssemblyAI</text>
+    <path d="M292 290H338" stroke="#CBD5E1" stroke-width="4" stroke-linecap="round"/>
+    <path d="M528 290H574" stroke="#CBD5E1" stroke-width="4" stroke-linecap="round"/>
+    <path d="M764 290H810" stroke="#CBD5E1" stroke-width="4" stroke-linecap="round"/>
+    <rect x="236" y="410" width="728" height="84" rx="18" fill="#172554" stroke="#3B82F6" stroke-width="2"/>
+    <text x="280" y="446" fill="#DBEAFE" font-size="22" font-weight="700">Quality gate</text>
+    <text x="280" y="476" fill="#BFDBFE" font-size="17">Check audio size, language, prompt hints, transcript completeness, and provider-specific limits before handing text to an LLM.</text>
+  </g>
+</svg>
