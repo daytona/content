@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="520" viewBox="0 0 1040 520" role="img" aria-labelledby="title desc">
+  <title id="title">Sapat batch transcription workflow in Daytona</title>
+  <desc id="desc">A workflow from recordings to ffmpeg conversion, provider transcription, correction, review, and archive.</desc>
+  <rect width="1040" height="520" fill="#f7f9fc"/>
+  <rect x="64" y="72" width="912" height="376" rx="16" fill="#ffffff" stroke="#c9d4e5"/>
+  <text x="92" y="124" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#1d2a3a">Batch transcription quality-control workflow</text>
+  <text x="92" y="158" font-family="Arial, sans-serif" font-size="16" fill="#556579">Run Sapat inside a Daytona workspace, then review transcripts before publishing or indexing them.</text>
+  <g font-family="Arial, sans-serif">
+    <g>
+      <rect x="92" y="218" width="142" height="92" rx="10" fill="#e8f3ff" stroke="#88b7e8"/>
+      <text x="163" y="252" text-anchor="middle" font-size="16" font-weight="700" fill="#17324d">Recordings</text>
+      <text x="163" y="278" text-anchor="middle" font-size="13" fill="#30475f">MP4 files or</text>
+      <text x="163" y="296" text-anchor="middle" font-size="13" fill="#30475f">single video</text>
+    </g>
+    <path d="M244 264H300" stroke="#718096" stroke-width="3" marker-end="url(#arrow)"/>
+    <g>
+      <rect x="310" y="218" width="142" height="92" rx="10" fill="#eef8ee" stroke="#91c995"/>
+      <text x="381" y="252" text-anchor="middle" font-size="16" font-weight="700" fill="#244a26">ffmpeg</text>
+      <text x="381" y="278" text-anchor="middle" font-size="13" fill="#315d35">Convert to MP3</text>
+      <text x="381" y="296" text-anchor="middle" font-size="13" fill="#315d35">with quality flag</text>
+    </g>
+    <path d="M462 264H518" stroke="#718096" stroke-width="3" marker-end="url(#arrow)"/>
+    <g>
+      <rect x="528" y="218" width="142" height="92" rx="10" fill="#fff3df" stroke="#e7b76e"/>
+      <text x="599" y="252" text-anchor="middle" font-size="16" font-weight="700" fill="#5a3a10">Provider</text>
+      <text x="599" y="278" text-anchor="middle" font-size="13" fill="#6b4a19">OpenAI, Groq,</text>
+      <text x="599" y="296" text-anchor="middle" font-size="13" fill="#6b4a19">or Azure</text>
+    </g>
+    <path d="M680 264H736" stroke="#718096" stroke-width="3" marker-end="url(#arrow)"/>
+    <g>
+      <rect x="746" y="218" width="142" height="92" rx="10" fill="#f2ebff" stroke="#b79be8"/>
+      <text x="817" y="252" text-anchor="middle" font-size="16" font-weight="700" fill="#3d2468">Correction</text>
+      <text x="817" y="278" text-anchor="middle" font-size="13" fill="#55387f">Optional LLM</text>
+      <text x="817" y="296" text-anchor="middle" font-size="13" fill="#55387f">cleanup pass</text>
+    </g>
+    <g>
+      <rect x="256" y="354" width="164" height="58" rx="10" fill="#fff" stroke="#c9d4e5"/>
+      <text x="338" y="379" text-anchor="middle" font-size="15" font-weight="700" fill="#1d2a3a">Review checklist</text>
+      <text x="338" y="399" text-anchor="middle" font-size="12" fill="#556579">names, terms, gaps</text>
+    </g>
+    <path d="M746 310C690 358 522 382 430 382" fill="none" stroke="#718096" stroke-width="3" marker-end="url(#arrow)"/>
+    <g>
+      <rect x="500" y="354" width="164" height="58" rx="10" fill="#fff" stroke="#c9d4e5"/>
+      <text x="582" y="379" text-anchor="middle" font-size="15" font-weight="700" fill="#1d2a3a">Version outputs</text>
+      <text x="582" y="399" text-anchor="middle" font-size="12" fill="#556579">raw, corrected, final</text>
+    </g>
+    <path d="M420 383H490" stroke="#718096" stroke-width="3" marker-end="url(#arrow)"/>
+    <g>
+      <rect x="744" y="354" width="164" height="58" rx="10" fill="#fff" stroke="#c9d4e5"/>
+      <text x="826" y="379" text-anchor="middle" font-size="15" font-weight="700" fill="#1d2a3a">Archive or index</text>
+      <text x="826" y="399" text-anchor="middle" font-size="12" fill="#556579">docs, search, notes</text>
+    </g>
+    <path d="M664 383H734" stroke="#718096" stroke-width="3" marker-end="url(#arrow)"/>
+  </g>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#718096"/>
+    </marker>
+  </defs>
+</svg>

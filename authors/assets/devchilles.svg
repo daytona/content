@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">devchilles author mark</title>
+  <desc id="desc">A simple geometric author mark for devchilles.</desc>
+  <rect width="512" height="512" rx="96" fill="#0f172a"/>
+  <circle cx="256" cy="256" r="168" fill="#1d4ed8"/>
+  <circle cx="256" cy="256" r="116" fill="#38bdf8"/>
+  <path d="M178 302h58c34 0 58-22 58-54s-24-54-58-54h-58v108zm42-34v-40h14c12 0 18 8 18 20s-6 20-18 20h-14z" fill="#f8fafc"/>
+  <path d="M315 194h42v108h-42V194z" fill="#f8fafc"/>
+</svg>
