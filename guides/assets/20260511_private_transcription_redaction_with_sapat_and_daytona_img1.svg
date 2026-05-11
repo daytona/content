@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="520" viewBox="0 0 1280 520" role="img" aria-labelledby="title desc">
+  <title id="title">Private transcription workflow with Sapat and Daytona</title>
+  <desc id="desc">A five step workflow from recording to Daytona workspace, Sapat transcription, local redaction, review gate, and sanitized transcript handoff.</desc>
+  <rect width="1280" height="520" fill="#07111f"/>
+  <defs>
+    <linearGradient id="panel" x1="0" x2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <text x="64" y="72" fill="#f8fafc" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700">Private transcription workflow</text>
+  <text x="64" y="108" fill="#94a3b8" font-family="Inter, Arial, sans-serif" font-size="18">Run Sapat in Daytona, redact locally, and share only sanitized transcripts.</text>
+  <g transform="translate(64 164)">
+    <rect width="190" height="180" rx="8" fill="url(#panel)" stroke="#334155"/>
+    <circle cx="40" cy="48" r="17" fill="#22c55e" filter="url(#glow)"/>
+    <text x="72" y="54" fill="#f8fafc" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700">Recording</text>
+    <text x="24" y="96" fill="#cbd5e1" font-family="Inter, Arial, sans-serif" font-size="15">Meeting audio or</text>
+    <text x="24" y="120" fill="#cbd5e1" font-family="Inter, Arial, sans-serif" font-size="15">demo video stays</text>
+    <text x="24" y="144" fill="#cbd5e1" font-family="Inter, Arial, sans-serif" font-size="15">inside workspace.</text>
+  </g>
+  <path d="M268 254 H340" stroke="#22c55e" stroke-width="3" fill="none"/>
+  <path d="M340 254 l-12 -8 v16 z" fill="#22c55e"/>
+  <g transform="translate(354 164)">
+    <rect width="190" height="180" rx="8" fill="url(#panel)" stroke="#334155"/>
+    <circle cx="40" cy="48" r="17" fill="#38bdf8" filter="url(#glow)"/>
+    <text x="72" y="54" fill="#f8fafc" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700">Daytona</text>
+    <text x="24" y="96" fill="#cbd5e1" font-family="Inter, Arial, sans-serif" font-size="15">Disposable Python</text>
+    <text x="24" y="120" fill="#cbd5e1" font-family="Inter, Arial, sans-serif" font-size="15">workspace with</text>
+    <text x="24" y="144" fill="#cbd5e1" font-family="Inter, Arial, sans-serif" font-size="15">provider secrets.</text>
+  </g>
+  <path d="M558 254 H630" stroke="#38bdf8" stroke-width="3" fill="none"/>
+  <path d="M630 254 l-12 -8 v16 z" fill="#38bdf8"/>
+  <g transform="translate(644 164)">
+    <rect width="190" height="180" rx="8" fill="url(#panel)" stroke="#334155"/>
+    <circle cx="40" cy="48" r="17" fill="#a78bfa" filter="url(#glow)"/>
+    <text x="72" y="54" fill="#f8fafc" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700">Sapat</text>
+    <text x="24" y="96" fill="#cbd5e1" font-family="Inter, Arial, sans-serif" font-size="15">FFmpeg converts</text>
+    <text x="24" y="120" fill="#cbd5e1" font-family="Inter, Arial, sans-serif" font-size="15">audio, provider</text>
+    <text x="24" y="144" fill="#cbd5e1" font-family="Inter, Arial, sans-serif" font-size="15">returns text.</text>
+  </g>
+  <path d="M848 254 H920" stroke="#a78bfa" stroke-width="3" fill="none"/>
+  <path d="M920 254 l-12 -8 v16 z" fill="#a78bfa"/>
+  <g transform="translate(934 164)">
+    <rect width="190" height="180" rx="8" fill="url(#panel)" stroke="#334155"/>
+    <circle cx="40" cy="48" r="17" fill="#f97316" filter="url(#glow)"/>
+    <text x="72" y="54" fill="#f8fafc" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700">Redact</text>
+    <text x="24" y="96" fill="#cbd5e1" font-family="Inter, Arial, sans-serif" font-size="15">Local script masks</text>
+    <text x="24" y="120" fill="#cbd5e1" font-family="Inter, Arial, sans-serif" font-size="15">emails, tokens, and</text>
+    <text x="24" y="144" fill="#cbd5e1" font-family="Inter, Arial, sans-serif" font-size="15">private names.</text>
+  </g>
+  <path d="M1029 356 v52 H254 v-52" stroke="#475569" stroke-width="2" fill="none" stroke-dasharray="8 8"/>
+  <text x="458" y="438" fill="#e2e8f0" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700">Review gate: compare raw .txt with .redacted.txt before sharing</text>
+</svg>
