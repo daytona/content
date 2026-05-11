@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+  <title id="title">Sapat developer brief workflow</title>
+  <desc id="desc">A workflow from demo recordings through Sapat transcription to a developer brief.</desc>
+  <rect width="1200" height="560" fill="#f8fafc"/>
+  <rect x="80" y="96" width="220" height="142" rx="18" fill="#e0f2fe" stroke="#0284c7" stroke-width="3"/>
+  <text x="190" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#0f172a">Recordings</text>
+  <text x="190" y="187" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#334155">demo.mp4</text>
+  <text x="190" y="213" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#334155">call.mp4</text>
+  <path d="M315 167h92" stroke="#334155" stroke-width="4" stroke-linecap="round"/>
+  <path d="M397 151l24 16-24 16z" fill="#334155"/>
+  <rect x="430" y="96" width="250" height="142" rx="18" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/>
+  <text x="555" y="144" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#0f172a">Daytona Workspace</text>
+  <text x="555" y="181" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#334155">Python, ffmpeg, Sapat</text>
+  <text x="555" y="207" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#334155">provider secrets in .env</text>
+  <path d="M695 167h92" stroke="#334155" stroke-width="4" stroke-linecap="round"/>
+  <path d="M777 151l24 16-24 16z" fill="#334155"/>
+  <rect x="810" y="96" width="310" height="142" rx="18" fill="#fef3c7" stroke="#d97706" stroke-width="3"/>
+  <text x="965" y="144" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#0f172a">Sapat Transcripts</text>
+  <text x="965" y="181" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#334155">raw .txt output</text>
+  <text x="965" y="207" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#334155">optional corrected copy</text>
+  <path d="M965 252v72" stroke="#334155" stroke-width="4" stroke-linecap="round"/>
+  <path d="M949 314l16 24 16-24z" fill="#334155"/>
+  <rect x="760" y="350" width="410" height="132" rx="18" fill="#ede9fe" stroke="#7c3aed" stroke-width="3"/>
+  <text x="965" y="399" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#0f172a">Developer Brief</text>
+  <text x="965" y="436" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#334155">repro steps, decisions, owners</text>
+  <text x="965" y="462" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#334155">ready for tickets and docs</text>
+  <rect x="80" y="350" width="560" height="132" rx="18" fill="#ffffff" stroke="#94a3b8" stroke-width="3"/>
+  <text x="360" y="398" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#0f172a">Review Loop</text>
+  <text x="360" y="435" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#334155">verify names, commands, timestamps, and action items</text>
+  <path d="M650 416h86" stroke="#334155" stroke-width="4" stroke-linecap="round"/>
+  <path d="M726 400l24 16-24 16z" fill="#334155"/>
+</svg>
