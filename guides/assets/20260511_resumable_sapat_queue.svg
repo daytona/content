@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">Resumable Sapat transcription queue workflow</title>
+  <desc id="desc">A workflow showing source videos entering a Daytona workspace, passing through Sapat and API providers, then producing transcripts and a manifest.</desc>
+  <defs>
+    <style>
+      .bg{fill:#f7f9fc}
+      .card{fill:#ffffff;stroke:#c8d1e1;stroke-width:2}
+      .accent{fill:#1d4ed8}
+      .green{fill:#0f766e}
+      .orange{fill:#b45309}
+      .text{font-family:Arial,Helvetica,sans-serif;fill:#111827}
+      .muted{fill:#4b5563}
+      .label{font-size:24px;font-weight:700}
+      .small{font-size:17px}
+      .tiny{font-size:15px}
+      .arrow{stroke:#334155;stroke-width:4;fill:none;marker-end:url(#arrow)}
+    </style>
+    <marker id="arrow" markerWidth="14" markerHeight="14" refX="10" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 Z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect class="bg" x="0" y="0" width="1200" height="520"/>
+  <rect class="card" x="52" y="120" width="190" height="170" rx="8"/>
+  <rect class="accent" x="52" y="120" width="190" height="12" rx="6"/>
+  <text class="text label" x="82" y="175">Input MP4s</text>
+  <text class="text small" x="82" y="210">incoming/*.mp4</text>
+  <text class="muted tiny" x="82" y="242">Raw demos, calls,</text>
+  <text class="muted tiny" x="82" y="264">lectures, or reviews</text>
+
+  <rect class="card" x="330" y="84" width="230" height="245" rx="8"/>
+  <rect class="green" x="330" y="84" width="230" height="12" rx="6"/>
+  <text class="text label" x="365" y="138">Daytona</text>
+  <text class="text small" x="365" y="174">Reproducible workspace</text>
+  <text class="muted tiny" x="365" y="207">.env credentials</text>
+  <text class="muted tiny" x="365" y="229">ffmpeg on PATH</text>
+  <text class="muted tiny" x="365" y="251">Sapat installed editable</text>
+  <text class="muted tiny" x="365" y="273">Queue script committed</text>
+
+  <rect class="card" x="650" y="70" width="230" height="272" rx="8"/>
+  <rect class="orange" x="650" y="70" width="230" height="12" rx="6"/>
+  <text class="text label" x="708" y="124">Sapat</text>
+  <text class="text small" x="693" y="160">Convert MP4 to MP3</text>
+  <text class="muted tiny" x="693" y="193">Quality L, M, or H</text>
+  <text class="muted tiny" x="693" y="215">OpenAI, Groq, Azure</text>
+  <text class="muted tiny" x="693" y="237">Optional correction pass</text>
+  <text class="muted tiny" x="693" y="259">Writes sidecar .txt</text>
+  <text class="muted tiny" x="693" y="281">Deletes temporary MP3</text>
+
+  <rect class="card" x="966" y="100" width="190" height="100" rx="8"/>
+  <rect class="accent" x="966" y="100" width="190" height="12" rx="6"/>
+  <text class="text label" x="1006" y="154">Manifest</text>
+  <text class="muted tiny" x="1002" y="181">runs/*.tsv status</text>
+
+  <rect class="card" x="966" y="255" width="190" height="112" rx="8"/>
+  <rect class="green" x="966" y="255" width="190" height="12" rx="6"/>
+  <text class="text label" x="995" y="312">Transcripts</text>
+  <text class="muted tiny" x="1005" y="339">transcripts/*.txt</text>
+
+  <path class="arrow" d="M245 205 H316"/>
+  <path class="arrow" d="M562 205 H635"/>
+  <path class="arrow" d="M882 170 H952"/>
+  <path class="arrow" d="M882 285 H952"/>
+  <path class="arrow" d="M1060 205 V241"/>
+
+  <text class="text label" x="52" y="440">Recoverable loop</text>
+  <text class="muted small" x="52" y="472">If the run stops, rerun the same queue command. Completed transcripts are skipped and missing outputs are retried.</text>
+</svg>
