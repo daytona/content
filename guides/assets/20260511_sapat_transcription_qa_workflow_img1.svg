@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="420" viewBox="0 0 1120 420" role="img" aria-labelledby="title desc">
+  <title id="title">Sapat transcription QA workflow in Daytona</title>
+  <desc id="desc">A five step workflow from source videos to reviewed transcript files.</desc>
+  <rect width="1120" height="420" fill="#f7f8fb"/>
+  <g fill="#102030" font-family="Arial, sans-serif">
+    <text x="52" y="58" font-size="28" font-weight="700">Repeatable Sapat transcription workflow</text>
+    <text x="52" y="88" font-size="16">Use Daytona to keep ffmpeg, Python dependencies, provider keys, and review scripts in one clean workspace.</text>
+  </g>
+  <g transform="translate(52 136)" font-family="Arial, sans-serif">
+    <g>
+      <rect width="176" height="150" rx="8" fill="#ffffff" stroke="#d7dce8"/>
+      <text x="22" y="42" font-size="18" font-weight="700" fill="#102030">1. Workspace</text>
+      <text x="22" y="76" font-size="14" fill="#405068">Create a Daytona</text>
+      <text x="22" y="98" font-size="14" fill="#405068">workspace from</text>
+      <text x="22" y="120" font-size="14" fill="#405068">the Sapat repo.</text>
+    </g>
+    <g transform="translate(212 0)">
+      <rect width="176" height="150" rx="8" fill="#ffffff" stroke="#d7dce8"/>
+      <text x="22" y="42" font-size="18" font-weight="700" fill="#102030">2. Configure</text>
+      <text x="22" y="76" font-size="14" fill="#405068">Add provider</text>
+      <text x="22" y="98" font-size="14" fill="#405068">keys in .env and</text>
+      <text x="22" y="120" font-size="14" fill="#405068">install ffmpeg.</text>
+    </g>
+    <g transform="translate(424 0)">
+      <rect width="176" height="150" rx="8" fill="#ffffff" stroke="#d7dce8"/>
+      <text x="22" y="42" font-size="18" font-weight="700" fill="#102030">3. Transcribe</text>
+      <text x="22" y="76" font-size="14" fill="#405068">Run Sapat on a</text>
+      <text x="22" y="98" font-size="14" fill="#405068">single video or a</text>
+      <text x="22" y="120" font-size="14" fill="#405068">directory batch.</text>
+    </g>
+    <g transform="translate(636 0)">
+      <rect width="176" height="150" rx="8" fill="#ffffff" stroke="#d7dce8"/>
+      <text x="22" y="42" font-size="18" font-weight="700" fill="#102030">4. Review</text>
+      <text x="22" y="76" font-size="14" fill="#405068">Check terms,</text>
+      <text x="22" y="98" font-size="14" fill="#405068">speaker changes,</text>
+      <text x="22" y="120" font-size="14" fill="#405068">and failures.</text>
+    </g>
+    <g transform="translate(848 0)">
+      <rect width="176" height="150" rx="8" fill="#ffffff" stroke="#d7dce8"/>
+      <text x="22" y="42" font-size="18" font-weight="700" fill="#102030">5. Handoff</text>
+      <text x="22" y="76" font-size="14" fill="#405068">Commit reviewed</text>
+      <text x="22" y="98" font-size="14" fill="#405068">transcripts with</text>
+      <text x="22" y="120" font-size="14" fill="#405068">run notes.</text>
+    </g>
+    <g stroke="#6b7b93" stroke-width="2" fill="none">
+      <path d="M184 75 H204"/>
+      <path d="M396 75 H416"/>
+      <path d="M608 75 H628"/>
+      <path d="M820 75 H840"/>
+    </g>
+  </g>
+  <text x="52" y="352" font-family="Arial, sans-serif" font-size="15" fill="#405068">Output: one .txt transcript per video plus a short review note that records provider, quality level, language, and known corrections.</text>
+</svg>
