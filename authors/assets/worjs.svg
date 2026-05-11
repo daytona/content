@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">worjs author mark</title>
+  <desc id="desc">A geometric author mark with the letters WJ.</desc>
+  <rect width="512" height="512" rx="88" fill="#102a43"/>
+  <circle cx="176" cy="184" r="72" fill="#22c55e"/>
+  <circle cx="336" cy="328" r="72" fill="#38bdf8"/>
+  <path d="M112 210h42l24 96 30-96h34l30 96 24-96h42l-46 142h-38l-29-88-29 88h-38L112 210z" fill="#f8fafc"/>
+  <path d="M324 168h42v126c0 40-25 66-65 66-20 0-39-7-52-19l20-31c8 8 17 12 27 12 17 0 28-10 28-31V168z" fill="#f8fafc"/>
+</svg>
