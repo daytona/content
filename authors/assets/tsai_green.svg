@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Tsai Green author avatar</title>
+  <desc id="desc">A simple geometric avatar for Tsai Green.</desc>
+  <rect width="512" height="512" rx="96" fill="#f5f1e8"/>
+  <circle cx="256" cy="190" r="92" fill="#25314a"/>
+  <path d="M104 454c18-95 75-148 152-148s134 53 152 148" fill="#2f7d58"/>
+  <circle cx="224" cy="182" r="13" fill="#f5f1e8"/>
+  <circle cx="288" cy="182" r="13" fill="#f5f1e8"/>
+  <path d="M215 235c24 22 58 22 82 0" fill="none" stroke="#f5f1e8" stroke-width="12" stroke-linecap="round"/>
+  <text x="256" y="442" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700" fill="#f5f1e8">TG</text>
+</svg>
