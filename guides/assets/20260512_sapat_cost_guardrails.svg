@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img" aria-labelledby="title desc">
+  <title id="title">Sapat cost guardrail workflow</title>
+  <desc id="desc">A workflow from media intake through duration estimate, policy gate, Sapat transcription, and transcript ledger.</desc>
+  <rect width="960" height="360" fill="#f7fafc"/>
+  <g font-family="Inter, Arial, sans-serif" font-size="18" fill="#172033">
+    <text x="48" y="54" font-size="28" font-weight="700">Sapat transcription cost guardrails in Daytona</text>
+    <text x="48" y="88" fill="#4a5568">Estimate duration and enforce a budget gate before paid transcription calls run.</text>
+  </g>
+  <g fill="#ffffff" stroke="#27364a" stroke-width="2">
+    <rect x="48" y="132" width="150" height="86" rx="8"/>
+    <rect x="236" y="132" width="150" height="86" rx="8"/>
+    <rect x="424" y="132" width="150" height="86" rx="8"/>
+    <rect x="612" y="132" width="150" height="86" rx="8"/>
+    <rect x="800" y="132" width="112" height="86" rx="8"/>
+  </g>
+  <g font-family="Inter, Arial, sans-serif" text-anchor="middle">
+    <text x="123" y="167" font-size="18" font-weight="700" fill="#172033">Media</text>
+    <text x="123" y="194" font-size="14" fill="#4a5568">MP4 files</text>
+    <text x="311" y="160" font-size="18" font-weight="700" fill="#172033">Manifest</text>
+    <text x="311" y="187" font-size="14" fill="#4a5568">Duration CSV</text>
+    <text x="499" y="160" font-size="18" font-weight="700" fill="#172033">Policy Gate</text>
+    <text x="499" y="187" font-size="14" fill="#4a5568">Cap minutes</text>
+    <text x="687" y="160" font-size="18" font-weight="700" fill="#172033">Sapat</text>
+    <text x="687" y="187" font-size="14" fill="#4a5568">API + quality</text>
+    <text x="856" y="160" font-size="18" font-weight="700" fill="#172033">Ledger</text>
+    <text x="856" y="187" font-size="14" fill="#4a5568">TXT outputs</text>
+  </g>
+  <g stroke="#2563eb" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M204 175h26"/>
+    <path d="M224 167l8 8-8 8"/>
+    <path d="M392 175h26"/>
+    <path d="M412 167l8 8-8 8"/>
+    <path d="M580 175h26"/>
+    <path d="M600 167l8 8-8 8"/>
+    <path d="M768 175h26"/>
+    <path d="M788 167l8 8-8 8"/>
+  </g>
+  <g font-family="Inter, Arial, sans-serif" font-size="15" fill="#172033">
+    <rect x="174" y="260" width="612" height="52" rx="8" fill="#e8f1ff" stroke="#9ec5ff"/>
+    <text x="480" y="292" text-anchor="middle">If the manifest exceeds the budget, split the batch before sending any API request.</text>
+  </g>
+</svg>
