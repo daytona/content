@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Searchable transcript archive workflow</title>
+  <desc id="desc">A workflow showing Daytona workspace, Sapat transcription, reviewed transcripts, metadata, and search.</desc>
+  <rect width="1200" height="675" fill="#f7f7f4"/>
+  <rect x="60" y="72" width="1080" height="531" rx="22" fill="#ffffff" stroke="#202124" stroke-width="3"/>
+  <text x="100" y="132" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" fill="#202124">Searchable Transcript Archive with Daytona and Sapat</text>
+  <text x="100" y="172" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#4f5a64">Create a reproducible workspace, transcribe recordings, review outputs, and search the archive.</text>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="100" y="245" width="180" height="118" rx="14" fill="#e7f0ff" stroke="#2454a6" stroke-width="2"/>
+    <text x="190" y="290" text-anchor="middle" font-size="22" font-weight="700" fill="#173b75">Daytona</text>
+    <text x="190" y="322" text-anchor="middle" font-size="16" fill="#173b75">Workspace</text>
+    <rect x="340" y="245" width="180" height="118" rx="14" fill="#f2ead7" stroke="#8b6425" stroke-width="2"/>
+    <text x="430" y="290" text-anchor="middle" font-size="22" font-weight="700" fill="#65430d">Sapat</text>
+    <text x="430" y="322" text-anchor="middle" font-size="16" fill="#65430d">Transcribe MP4</text>
+    <rect x="580" y="245" width="180" height="118" rx="14" fill="#e4f4e8" stroke="#257544" stroke-width="2"/>
+    <text x="670" y="290" text-anchor="middle" font-size="22" font-weight="700" fill="#13592d">Review</text>
+    <text x="670" y="322" text-anchor="middle" font-size="16" fill="#13592d">Clean TXT</text>
+    <rect x="820" y="245" width="180" height="118" rx="14" fill="#fde8e1" stroke="#b44b2b" stroke-width="2"/>
+    <text x="910" y="290" text-anchor="middle" font-size="22" font-weight="700" fill="#823016">Metadata</text>
+    <text x="910" y="322" text-anchor="middle" font-size="16" fill="#823016">Manifest CSV</text>
+    <rect x="460" y="438" width="280" height="94" rx="14" fill="#202124"/>
+    <text x="600" y="478" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">Search</text>
+    <text x="600" y="508" text-anchor="middle" font-size="16" fill="#d8dee4">ripgrep, SQLite, or knowledge base</text>
+  </g>
+  <g stroke="#202124" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M282 304 H335"/>
+    <path d="M322 292 L336 304 L322 316"/>
+    <path d="M522 304 H575"/>
+    <path d="M562 292 L576 304 L562 316"/>
+    <path d="M762 304 H815"/>
+    <path d="M802 292 L816 304 L802 316"/>
+    <path d="M910 364 C910 432 745 438 683 438"/>
+    <path d="M698 426 L682 438 L698 450"/>
+    <path d="M670 364 C670 408 630 420 616 438"/>
+    <path d="M632 436 L616 438 L624 424"/>
+  </g>
+  <text x="100" y="568" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#59636e">Output: searchable transcripts, source metadata, review notes, and reusable customer or engineering knowledge.</text>
+</svg>
