@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="title desc">
+  <title id="title">Sapat transcript review workflow in Daytona</title>
+  <desc id="desc">Workflow from recordings to Sapat transcription, review queue, corrected transcript, and team handoff.</desc>
+  <rect width="960" height="420" fill="#f8fafc"/>
+  <rect x="60" y="90" width="155" height="95" rx="12" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+  <text x="137.5" y="130" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#0f172a">Recordings</text>
+  <text x="137.5" y="158" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#334155">MP4 files</text>
+  <rect x="280" y="90" width="155" height="95" rx="12" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+  <text x="357.5" y="128" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#0f172a">Sapat</text>
+  <text x="357.5" y="156" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#334155">ffmpeg + API</text>
+  <rect x="500" y="90" width="155" height="95" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+  <text x="577.5" y="128" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#0f172a">Review Queue</text>
+  <text x="577.5" y="156" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#334155">status + notes</text>
+  <rect x="720" y="90" width="155" height="95" rx="12" fill="#fce7f3" stroke="#be185d" stroke-width="2"/>
+  <text x="797.5" y="128" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#0f172a">Handoff</text>
+  <text x="797.5" y="156" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#334155">approved notes</text>
+  <path d="M215 137.5 H280" stroke="#475569" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <path d="M435 137.5 H500" stroke="#475569" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <path d="M655 137.5 H720" stroke="#475569" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <rect x="170" y="260" width="620" height="72" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="480" y="290" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#0f172a">Daytona workspace</text>
+  <text x="480" y="318" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#334155">same repo, same dependencies, same review commands for every contributor</text>
+  <path d="M357.5 185 V260" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 6" fill="none"/>
+  <path d="M577.5 185 V260" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 6" fill="none"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#475569"/>
+    </marker>
+  </defs>
+</svg>
