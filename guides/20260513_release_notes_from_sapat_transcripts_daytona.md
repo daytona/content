@@ -75,7 +75,7 @@ Inside the workspace, install the system and Python dependencies:
 ```bash
 sudo apt-get update
 sudo apt-get install -y ffmpeg
-python -m venv .venv
+python3 -m venv .venv
 source .venv/bin/activate
 pip install -e .
 ```
