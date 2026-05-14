@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">Two Daytona workspaces compare AI engineer output before one final patch</title>
+  <desc id="desc">Omni Engineer and Claude Engineer run in separate Daytona workspaces, review the same target repository, and feed a single verified patch.</desc>
+  <rect width="1200" height="520" fill="#f7f9fc"/>
+  <rect x="70" y="74" width="310" height="250" rx="18" fill="#ffffff" stroke="#235789" stroke-width="4"/>
+  <rect x="445" y="74" width="310" height="250" rx="18" fill="#ffffff" stroke="#2f855a" stroke-width="4"/>
+  <rect x="820" y="74" width="310" height="250" rx="18" fill="#ffffff" stroke="#7c3aed" stroke-width="4"/>
+  <text x="225" y="126" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#15324a">Daytona Workspace A</text>
+  <text x="225" y="170" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" fill="#235789">Omni Engineer</text>
+  <text x="225" y="218" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#334155">Terminal-first review</text>
+  <text x="225" y="252" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#334155">OPENROUTER_API_KEY</text>
+  <text x="600" y="126" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#173d2a">Target Repository</text>
+  <text x="600" y="170" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" fill="#2f855a">One bounded task</text>
+  <text x="600" y="218" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#334155">Same files, same checks</text>
+  <text x="600" y="252" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#334155">No committed secrets</text>
+  <text x="975" y="126" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#3f1d86">Daytona Workspace B</text>
+  <text x="975" y="170" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" fill="#7c3aed">Claude Engineer</text>
+  <text x="975" y="218" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#334155">CLI or web review</text>
+  <text x="975" y="252" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#334155">ANTHROPIC_API_KEY</text>
+  <path d="M380 198 H445" stroke="#64748b" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+  <path d="M820 198 H755" stroke="#64748b" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+  <rect x="360" y="382" width="480" height="74" rx="16" fill="#111827"/>
+  <text x="600" y="428" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#ffffff">Compare outputs, apply one verified patch</text>
+  <path d="M225 324 C300 378 410 404 360 419" stroke="#235789" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+  <path d="M975 324 C900 378 790 404 840 419" stroke="#7c3aed" stroke-width="5" fill="none" marker-end="url(#arrow)"/>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2 2 L10 6 L2 10 Z" fill="#64748b"/>
+    </marker>
+  </defs>
+</svg>
