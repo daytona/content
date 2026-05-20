@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="620" viewBox="0 0 1280 620" role="img" aria-label="Transcript regression harness flow">
+  <rect width="1280" height="620" fill="#0f172a"/>
+  <text x="80" y="92" fill="#f8fafc" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700">Sapat Transcript Regression Harness</text>
+  <text x="80" y="134" fill="#cbd5e1" font-family="Arial, Helvetica, sans-serif" font-size="20">A small quality gate before larger transcription batches in Daytona</text>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="80" y="210" width="220" height="128" rx="18" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+    <text x="190" y="258" fill="#f8fafc" font-size="24" font-weight="700" text-anchor="middle">Audio Fixtures</text>
+    <text x="190" y="292" fill="#cbd5e1" font-size="18" text-anchor="middle">short MP4 files</text>
+    <text x="190" y="318" fill="#cbd5e1" font-size="18" text-anchor="middle">known terms</text>
+
+    <rect x="380" y="210" width="220" height="128" rx="18" fill="#1e293b" stroke="#a78bfa" stroke-width="2"/>
+    <text x="490" y="258" fill="#f8fafc" font-size="24" font-weight="700" text-anchor="middle">Sapat Run</text>
+    <text x="490" y="292" fill="#cbd5e1" font-size="18" text-anchor="middle">provider and flags</text>
+    <text x="490" y="318" fill="#cbd5e1" font-size="18" text-anchor="middle">MP3 conversion</text>
+
+    <rect x="680" y="210" width="220" height="128" rx="18" fill="#1e293b" stroke="#34d399" stroke-width="2"/>
+    <text x="790" y="258" fill="#f8fafc" font-size="24" font-weight="700" text-anchor="middle">Transcript</text>
+    <text x="790" y="292" fill="#cbd5e1" font-size="18" text-anchor="middle">sidecar .txt file</text>
+    <text x="790" y="318" fill="#cbd5e1" font-size="18" text-anchor="middle">current output</text>
+
+    <rect x="980" y="210" width="220" height="128" rx="18" fill="#1e293b" stroke="#f59e0b" stroke-width="2"/>
+    <text x="1090" y="258" fill="#f8fafc" font-size="24" font-weight="700" text-anchor="middle">Phrase Gate</text>
+    <text x="1090" y="292" fill="#cbd5e1" font-size="18" text-anchor="middle">expected snippets</text>
+    <text x="1090" y="318" fill="#cbd5e1" font-size="18" text-anchor="middle">pass or fail</text>
+
+    <path d="M310 274h58" stroke="#94a3b8" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+    <path d="M610 274h58" stroke="#94a3b8" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+    <path d="M910 274h58" stroke="#94a3b8" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+
+    <rect x="230" y="430" width="820" height="82" rx="16" fill="#111827" stroke="#475569" stroke-width="2"/>
+    <text x="640" y="464" fill="#f8fafc" font-size="22" font-weight="700" text-anchor="middle">Run Manifest</text>
+    <text x="640" y="494" fill="#cbd5e1" font-size="18" text-anchor="middle">fixture, provider, quality, language, prompt, temperature, correction, output path</text>
+  </g>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+</svg>
