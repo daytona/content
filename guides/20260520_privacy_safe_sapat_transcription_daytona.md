@@ -28,6 +28,14 @@ The workflow below keeps credentials and raw recordings out of commits, stages t
 - Add a local review gate that masks common sensitive patterns and forces a human pass before the transcript is used downstream.
 - Hand off only the redacted transcript, a small manifest, and the command notes needed to reproduce the run.
 
+## Scope and non-overlap
+
+This workflow intentionally uses Sapat's existing provider path instead of adding a new transcription provider.
+The current Sapat CLI already routes `--api openai`, `--api groq`, and `--api azure`; this guide wraps that path with workspace isolation, repeatable validation, and transcript review controls.
+
+That makes the guide complementary to provider-specific work.
+If your team later adopts another Sapat provider, the same safety model still applies: keep provider secrets local, stage raw recordings in ignored workspace folders, run one small sample first, redact before handoff, and record the command that produced the reviewed artifact.
+
 ## Prerequisites
 
 You need the Daytona CLI installed and authenticated, a GitHub account that can clone public repositories, Python 3.6 or newer, and `ffmpeg` available in the workspace.
@@ -62,6 +70,19 @@ sudo apt-get install -y ffmpeg
 
 The editable install is convenient while you are reading or testing the CLI because it exposes the `sapat` command without requiring a wheel build. If you prefer the package flow from the Sapat README, you can run `python -m build` and install the generated wheel from `dist/`.
 
+Before adding credentials, run source-level checks that do not call any provider API.
+They confirm the CLI entry point and transcription modules are importable in the Daytona workspace.
+
+```bash
+sapat --help
+python -m py_compile \
+  src/sapat/script.py \
+  src/sapat/transcription/base.py \
+  src/sapat/transcription/openai.py \
+  src/sapat/transcription/groq.py \
+  src/sapat/transcription/azure.py
+```
+
 ## Step 2: Keep secrets and working files out of commits
 
 Create a local `.env` file for one transcription provider. The values below are placeholders. Replace them only inside your private workspace.
@@ -89,6 +110,16 @@ EOF
 ```
 
 This matters because generated transcript files can look harmless during development. They are plain text, easy to diff, and easy to paste. Treat them as sensitive until someone reviews them.
+
+Keep the workspace boundary explicit:
+
+| Artifact | Where it stays | Handoff rule |
+| --- | --- | --- |
+| `.env` | Daytona workspace only | Never copy into tickets, docs, PRs, or chat |
+| Raw `.mp4` files | `workspace/recordings/` | Keep local unless there is a separate approved sharing path |
+| Raw `.txt` transcripts | `workspace/transcripts/` | Use only as redaction input |
+| Redacted transcript | `workspace/review/` | Share only after manual review |
+| `SHA256SUMS` | `workspace/review/` | Share with the reviewed transcript when integrity matters |
 
 ## Step 3: Run a single-file transcription pass
 
@@ -125,13 +156,10 @@ cp workspace/recordings/customer-demo.txt workspace/transcripts/customer-demo.ra
 The first redaction pass should be deterministic. It will not catch every sensitive detail, but it can remove common patterns before a human reads the transcript. This example masks email addresses, phone-like strings, and several common token prefixes.
 
 ```bash
-python - <<'PY'
+cat > workspace/review/redact_transcript.py <<'PY'
 from pathlib import Path
 import re
-
-src = Path("workspace/transcripts/customer-demo.raw.txt")
-dst = Path("workspace/review/customer-demo.redacted.txt")
-text = src.read_text()
+import sys
 
 patterns = [
     (r"\b[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}\b", "[EMAIL]"),
@@ -139,13 +167,22 @@ patterns = [
     (r"\b(?:sk-|ghp_|xox[baprs]-)[A-Za-z0-9_-]{12,}\b", "[TOKEN]"),
 ]
 
-for pattern, replacement in patterns:
-    text = re.sub(pattern, replacement, text, flags=re.IGNORECASE)
+def redact_file(src: Path, dst: Path) -> None:
+    text = src.read_text()
+    for pattern, replacement in patterns:
+        text = re.sub(pattern, replacement, text, flags=re.IGNORECASE)
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    dst.write_text(text)
 
-dst.parent.mkdir(parents=True, exist_ok=True)
-dst.write_text(text)
-print(dst)
+if len(sys.argv) != 3:
+    raise SystemExit("usage: redact_transcript.py <input.txt> <output.txt>")
+
+redact_file(Path(sys.argv[1]), Path(sys.argv[2]))
 PY
+
+python workspace/review/redact_transcript.py \
+  workspace/transcripts/customer-demo.raw.txt \
+  workspace/review/customer-demo.redacted.txt
 ```
 
 Add a project-specific sensitive term file for the manual pass. Keep the example file generic and store real terms only in ignored local files.
@@ -156,6 +193,26 @@ customer_name
 internal_project_code
 private_hostname
 EOF
+```
+
+You can validate the redaction workflow without provider credentials by using a synthetic transcript.
+This checks the local safety gate before any real audio leaves the workspace.
+
+```bash
+cat > workspace/transcripts/redaction-smoke.raw.txt <<'EOF'
+Email alex@example.com or call +1 415 555 0188. The temporary token is sk-live-redactiondemo123.
+EOF
+
+python workspace/review/redact_transcript.py \
+  workspace/transcripts/redaction-smoke.raw.txt \
+  workspace/review/redaction-smoke.redacted.txt
+
+if grep -E 'alex@example.com|415 555 0188|sk-live-redactiondemo123' workspace/review/redaction-smoke.redacted.txt; then
+  echo "redaction smoke test failed"
+  exit 1
+fi
+
+echo "redaction smoke test passed"
 ```
 
 Now review `workspace/review/customer-demo.redacted.txt` manually. Search for each real sensitive term you care about, plus common words that hint at private context: `password`, `token`, `secret`, `key`, `customer`, `email`, `phone`, `incident`, `host`, `domain`, and `account`.
@@ -169,6 +226,7 @@ Use a short checklist before any transcript leaves the workspace. The goal is no
 | Provider config is local | `git status --short .env workspace` | `.env` and workspace files are not staged |
 | Transcript exists | `test -s workspace/transcripts/customer-demo.raw.txt` | Raw transcript file is present for review |
 | Redaction file exists | `test -s workspace/review/customer-demo.redacted.txt` | Redacted file is non-empty |
+| Redaction script is smoke-tested | Run the synthetic transcript test above | Known sample email, phone, and token strings are masked |
 | Common PII patterns are masked | Search the redacted file for email, phone, and token patterns | No obvious raw sensitive pattern remains |
 | Domain terms are reviewed | Search for your local sensitive term list | Private names are removed, generalized, or approved |
 | Artifact is reproducible | Save the Sapat command and provider choice in notes | Another engineer can repeat the run |
@@ -232,6 +290,15 @@ Do not commit this manifest if it contains real customer names, reviewer names, 
 **Problem:** The correction pass changes wording too aggressively.
 
 **Solution:** Run without `--correct` for the first pass and compare the raw transcript against the corrected transcript on a short recording. Use the corrected version only when readability improves without changing technical meaning.
+Test `--correct` with the selected provider before enabling it on a batch, because the correction step sends transcript context through an additional model call.
+
+**Problem:** Directory mode skips files you expected it to transcribe.
+
+**Solution:** Put `.mp4` files directly in the selected directory. The current Sapat directory flow processes `.mp4` files in that folder; convert or move other formats before the batch run.
+
+**Problem:** You changed `--quality`, but the next run still looks like an old audio conversion.
+
+**Solution:** Check for a leftover `.mp3` next to the video after a failed or interrupted run. Sapat normally removes the temporary MP3 after processing, but if one remains, remove it before rerunning with different quality settings.
 
 **Problem:** The redaction script misses a private term.
 
@@ -249,6 +316,11 @@ That is enough structure for small teams to move faster without turning every tr
 ## References
 
 - [Sapat repository and README](https://github.com/nkkko/sapat)
+- [Sapat CLI source](https://github.com/nkkko/sapat/blob/main/src/sapat/script.py)
+- [Sapat transcription base flow](https://github.com/nkkko/sapat/blob/main/src/sapat/transcription/base.py)
+- [Sapat OpenAI provider source](https://github.com/nkkko/sapat/blob/main/src/sapat/transcription/openai.py)
+- [Sapat Groq provider source](https://github.com/nkkko/sapat/blob/main/src/sapat/transcription/groq.py)
+- [Sapat Azure provider source](https://github.com/nkkko/sapat/blob/main/src/sapat/transcription/azure.py)
 - [Daytona documentation](https://www.daytona.io/docs/)
 - [OpenAI audio transcription API reference](https://platform.openai.com/docs/api-reference/audio/createTranscription)
 - [Groq audio transcription documentation](https://console.groq.com/docs/speech-to-text)
