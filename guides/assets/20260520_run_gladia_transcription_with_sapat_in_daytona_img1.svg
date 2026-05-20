@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">Sapat and Gladia transcription workflow</title>
+  <desc id="desc">A workflow diagram showing Daytona, Sapat, Gladia upload, polling, and transcript output.</desc>
+  <rect width="1200" height="520" fill="#f8fafc"/>
+  <rect x="60" y="90" width="200" height="150" rx="18" fill="#e0f2fe" stroke="#0369a1" stroke-width="3"/>
+  <text x="160" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#0f172a">Daytona</text>
+  <text x="160" y="188" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#334155">workspace</text>
+  <rect x="340" y="90" width="200" height="150" rx="18" fill="#dcfce7" stroke="#15803d" stroke-width="3"/>
+  <text x="440" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#0f172a">Sapat CLI</text>
+  <text x="440" y="188" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#334155">MP4 to MP3</text>
+  <rect x="620" y="90" width="200" height="150" rx="18" fill="#fef3c7" stroke="#d97706" stroke-width="3"/>
+  <text x="720" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#0f172a">Gladia</text>
+  <text x="720" y="188" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#334155">upload audio</text>
+  <rect x="900" y="90" width="200" height="150" rx="18" fill="#ede9fe" stroke="#7c3aed" stroke-width="3"/>
+  <text x="1000" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#0f172a">Job Result</text>
+  <text x="1000" y="188" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#334155">poll until done</text>
+  <rect x="340" y="320" width="520" height="110" rx="18" fill="#ffffff" stroke="#475569" stroke-width="3"/>
+  <text x="600" y="366" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#0f172a">Transcript saved beside source file</text>
+  <text x="600" y="402" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#334155">review text, run notes, and cleanup</text>
+  <path d="M260 165 H340" stroke="#0f172a" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+  <path d="M540 165 H620" stroke="#0f172a" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+  <path d="M820 165 H900" stroke="#0f172a" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+  <path d="M1000 240 C1000 300 860 350 860 375" stroke="#0f172a" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+  <path d="M440 240 C440 290 440 300 440 320" stroke="#0f172a" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2 2 L10 6 L2 10 Z" fill="#0f172a"/>
+    </marker>
+  </defs>
+</svg>
