@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+  <title id="title">fal.ai-backed Sapat workflow in Daytona</title>
+  <desc id="desc">A workflow diagram showing recordings moving through a Daytona workspace, Sapat, fal.ai Whisper, and transcript review.</desc>
+  <rect width="1200" height="620" fill="#f8fafc"/>
+  <rect x="54" y="54" width="1092" height="512" rx="24" fill="#ffffff" stroke="#d8dee9" stroke-width="2"/>
+  <text x="96" y="112" fill="#172033" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700">Reproducible fal.ai Transcription Flow</text>
+  <text x="96" y="151" fill="#5b6678" font-family="Arial, Helvetica, sans-serif" font-size="18">Run Sapat in Daytona, send prepared audio to fal.ai Whisper, and review transcript artifacts before handoff.</text>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="96" y="226" width="190" height="150" rx="18" fill="#eef4ff" stroke="#9ab6e8" stroke-width="2"/>
+    <text x="126" y="270" fill="#172033" font-size="22" font-weight="700">Recordings</text>
+    <text x="126" y="305" fill="#42526b" font-size="16">MP4, M4A, WAV,</text>
+    <text x="126" y="330" fill="#42526b" font-size="16">or existing MP3</text>
+
+    <rect x="346" y="226" width="190" height="150" rx="18" fill="#eefaf3" stroke="#8bc7a5" stroke-width="2"/>
+    <text x="376" y="270" fill="#172033" font-size="22" font-weight="700">Daytona</text>
+    <text x="376" y="305" fill="#42526b" font-size="16">Clean Python</text>
+    <text x="376" y="330" fill="#42526b" font-size="16">workspace</text>
+
+    <rect x="596" y="226" width="190" height="150" rx="18" fill="#fff8e8" stroke="#f2bf63" stroke-width="2"/>
+    <text x="626" y="270" fill="#172033" font-size="22" font-weight="700">Sapat</text>
+    <text x="626" y="305" fill="#42526b" font-size="16">ffmpeg conversion</text>
+    <text x="626" y="330" fill="#42526b" font-size="16">--api fal</text>
+
+    <rect x="846" y="226" width="210" height="150" rx="18" fill="#f4f1ff" stroke="#b7a9ef" stroke-width="2"/>
+    <text x="876" y="270" fill="#172033" font-size="22" font-weight="700">fal.ai Whisper</text>
+    <text x="876" y="305" fill="#42526b" font-size="16">fal-client upload</text>
+    <text x="876" y="330" fill="#42526b" font-size="16">hosted inference</text>
+
+    <rect x="372" y="430" width="452" height="82" rx="18" fill="#ecfeff" stroke="#67c7d3" stroke-width="2"/>
+    <text x="408" y="466" fill="#172033" font-size="21" font-weight="700">Reviewed transcript package</text>
+    <text x="408" y="494" fill="#42526b" font-size="16">Text output, model metadata, known issues, and handoff notes</text>
+  </g>
+
+  <g fill="none" stroke="#64748b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M286 301 H342"/>
+    <path d="M536 301 H592"/>
+    <path d="M786 301 H842"/>
+    <path d="M951 376 C951 443 880 471 824 471"/>
+    <path d="M372 471 C312 471 191 438 191 376"/>
+  </g>
+
+  <g fill="#64748b">
+    <path d="M342 301 l-12 -8 v16z"/>
+    <path d="M592 301 l-12 -8 v16z"/>
+    <path d="M842 301 l-12 -8 v16z"/>
+    <path d="M824 471 l13 -8 v16z"/>
+    <path d="M191 376 l8 13 h-16z"/>
+  </g>
+</svg>
