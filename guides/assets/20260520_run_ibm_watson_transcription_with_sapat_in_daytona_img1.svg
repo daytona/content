@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">Sapat and IBM Watson transcription workflow</title>
+  <desc id="desc">A workflow diagram showing Daytona, Sapat, IBM Watson Speech to Text, and transcript output.</desc>
+  <rect width="1200" height="520" fill="#f8fafc"/>
+  <rect x="70" y="95" width="210" height="150" rx="18" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+  <text x="175" y="155" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#0f172a">Daytona</text>
+  <text x="175" y="192" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#334155">workspace</text>
+  <rect x="360" y="95" width="210" height="150" rx="18" fill="#dcfce7" stroke="#15803d" stroke-width="3"/>
+  <text x="465" y="155" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#0f172a">Sapat CLI</text>
+  <text x="465" y="192" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#334155">MP4 to MP3</text>
+  <rect x="650" y="95" width="250" height="150" rx="18" fill="#eef2ff" stroke="#4338ca" stroke-width="3"/>
+  <text x="775" y="155" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#0f172a">IBM Watson</text>
+  <text x="775" y="192" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#334155">POST /v1/recognize</text>
+  <rect x="430" y="320" width="360" height="110" rx="18" fill="#ffffff" stroke="#475569" stroke-width="3"/>
+  <text x="610" y="366" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#0f172a">Transcript</text>
+  <text x="610" y="402" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#334155">saved as .txt for review</text>
+  <path d="M280 170 H360" stroke="#0f172a" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+  <path d="M570 170 H650" stroke="#0f172a" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+  <path d="M775 245 C775 290 720 320 690 335" stroke="#0f172a" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+  <path d="M465 245 C465 285 500 315 530 335" stroke="#0f172a" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2 2 L10 6 L2 10 Z" fill="#0f172a"/>
+    </marker>
+  </defs>
+</svg>
