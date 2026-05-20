@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+  <title id="title">Amazon Transcribe Sapat Daytona workflow</title>
+  <desc id="desc">A workflow from Daytona to Sapat, S3 media storage, Amazon Transcribe, and text output.</desc>
+  <rect width="1200" height="560" fill="#f7f7f2"/>
+  <rect x="48" y="88" width="210" height="172" rx="10" fill="#ffffff" stroke="#1c3d5a" stroke-width="3"/>
+  <rect x="298" y="88" width="210" height="172" rx="10" fill="#ffffff" stroke="#2d6a4f" stroke-width="3"/>
+  <rect x="548" y="88" width="210" height="172" rx="10" fill="#ffffff" stroke="#7f4f24" stroke-width="3"/>
+  <rect x="798" y="88" width="210" height="172" rx="10" fill="#ffffff" stroke="#d97706" stroke-width="3"/>
+  <rect x="1048" y="88" width="120" height="172" rx="10" fill="#ffffff" stroke="#5a4fcf" stroke-width="3"/>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#222"/>
+    </marker>
+  </defs>
+  <path d="M258 174h40" stroke="#222" stroke-width="4" marker-end="url(#arrow)"/>
+  <path d="M508 174h40" stroke="#222" stroke-width="4" marker-end="url(#arrow)"/>
+  <path d="M758 174h40" stroke="#222" stroke-width="4" marker-end="url(#arrow)"/>
+  <path d="M1008 174h40" stroke="#222" stroke-width="4" marker-end="url(#arrow)"/>
+  <text x="153" y="142" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#1c3d5a">Daytona</text>
+  <text x="153" y="186" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#27343f">Clean Python</text>
+  <text x="153" y="216" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#27343f">workspace</text>
+  <text x="403" y="142" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#2d6a4f">Sapat</text>
+  <text x="403" y="186" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#27343f">Video to MP3</text>
+  <text x="403" y="216" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#27343f">provider CLI</text>
+  <text x="653" y="142" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#7f4f24">S3</text>
+  <text x="653" y="186" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#27343f">Media file</text>
+  <text x="653" y="216" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#27343f">URI</text>
+  <text x="903" y="142" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#d97706">Transcribe</text>
+  <text x="903" y="186" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#27343f">Batch job</text>
+  <text x="903" y="216" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#27343f">polling</text>
+  <text x="1108" y="142" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#5a4fcf">Text</text>
+  <text x="1108" y="186" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#27343f">Saved</text>
+  <text x="1108" y="216" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#27343f">locally</text>
+  <rect x="150" y="340" width="900" height="94" rx="10" fill="#fff4df" stroke="#d97706" stroke-width="2"/>
+  <text x="600" y="382" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#5f3707">Amazon Transcribe reads from S3, so the provider uploads the converted MP3 first.</text>
+  <text x="600" y="416" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#27343f">Tests mock AWS clients so the workflow can be validated before using cloud resources.</text>
+</svg>
