@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Gladia transcription flow with Sapat and Daytona</title>
+  <desc id="desc">A Daytona workspace runs Sapat, converts video to audio, sends it to Gladia, and writes a transcript.</desc>
+  <rect width="1200" height="630" fill="#f7f9fc"/>
+  <rect x="52" y="64" width="1096" height="502" rx="28" fill="#ffffff" stroke="#d7deea" stroke-width="3"/>
+  <text x="600" y="126" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700" fill="#172033">Gladia transcription with Sapat in Daytona</text>
+  <text x="600" y="168" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#556170">Create a reproducible workspace, run the CLI, and collect the transcript.</text>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="98" y="250" width="210" height="142" rx="18" fill="#e8f2ff" stroke="#78aef0" stroke-width="2"/>
+    <text x="203" y="303" text-anchor="middle" font-size="25" font-weight="700" fill="#123a63">Daytona</text>
+    <text x="203" y="338" text-anchor="middle" font-size="18" fill="#29465f">Workspace setup</text>
+    <text x="203" y="365" text-anchor="middle" font-size="18" fill="#29465f">Python + ffmpeg</text>
+    <path d="M318 321h86" stroke="#6d7786" stroke-width="5" stroke-linecap="round"/>
+    <path d="M404 321l-18-12v24z" fill="#6d7786"/>
+    <rect x="414" y="250" width="210" height="142" rx="18" fill="#eef9ee" stroke="#77bd80" stroke-width="2"/>
+    <text x="519" y="303" text-anchor="middle" font-size="25" font-weight="700" fill="#1f5d28">Sapat</text>
+    <text x="519" y="338" text-anchor="middle" font-size="18" fill="#315739">Convert video</text>
+    <text x="519" y="365" text-anchor="middle" font-size="18" fill="#315739">Call --api gladia</text>
+    <path d="M634 321h86" stroke="#6d7786" stroke-width="5" stroke-linecap="round"/>
+    <path d="M720 321l-18-12v24z" fill="#6d7786"/>
+    <rect x="730" y="250" width="210" height="142" rx="18" fill="#fff2df" stroke="#f0aa4f" stroke-width="2"/>
+    <text x="835" y="303" text-anchor="middle" font-size="25" font-weight="700" fill="#6b3d04">Gladia API</text>
+    <text x="835" y="338" text-anchor="middle" font-size="18" fill="#654a25">Upload audio</text>
+    <text x="835" y="365" text-anchor="middle" font-size="18" fill="#654a25">Poll result</text>
+    <path d="M950 321h86" stroke="#6d7786" stroke-width="5" stroke-linecap="round"/>
+    <path d="M1036 321l-18-12v24z" fill="#6d7786"/>
+    <rect x="1046" y="250" width="90" height="142" rx="18" fill="#f4eefe" stroke="#a381dc" stroke-width="2"/>
+    <text x="1091" y="313" text-anchor="middle" font-size="21" font-weight="700" fill="#4b3278">TXT</text>
+    <text x="1091" y="347" text-anchor="middle" font-size="16" fill="#4b3278">file</text>
+  </g>
+  <text x="600" y="489" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#273244">The generated transcript lands beside the original video file.</text>
+</svg>
