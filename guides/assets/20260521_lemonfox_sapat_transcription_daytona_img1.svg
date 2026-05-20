@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="title desc">
+  <title id="title">Lemonfox Sapat transcription workflow in Daytona</title>
+  <desc id="desc">A workflow diagram showing video input, Daytona workspace, Sapat conversion, Lemonfox transcription, and transcript output.</desc>
+  <rect width="1200" height="640" fill="#f7f8fb"/>
+  <rect x="70" y="92" width="1060" height="456" rx="22" fill="#ffffff" stroke="#d7dce5" stroke-width="2"/>
+  <text x="110" y="148" fill="#111827" font-family="Arial, sans-serif" font-size="34" font-weight="700">Sapat transcription workflow in Daytona</text>
+  <text x="110" y="188" fill="#4b5563" font-family="Arial, sans-serif" font-size="20">Keep the workspace reproducible, keep provider credentials out of Git, and verify each step.</text>
+
+  <g font-family="Arial, sans-serif">
+    <rect x="112" y="268" width="176" height="118" rx="14" fill="#ecfeff" stroke="#0891b2" stroke-width="2"/>
+    <text x="200" y="314" text-anchor="middle" fill="#164e63" font-size="22" font-weight="700">Video file</text>
+    <text x="200" y="348" text-anchor="middle" fill="#0f766e" font-size="17">.mp4 input</text>
+
+    <path d="M304 327 H407" stroke="#64748b" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+
+    <rect x="425" y="248" width="216" height="158" rx="14" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+    <text x="533" y="296" text-anchor="middle" fill="#312e81" font-size="22" font-weight="700">Daytona</text>
+    <text x="533" y="329" text-anchor="middle" fill="#4338ca" font-size="17">Python + FFmpeg</text>
+    <text x="533" y="358" text-anchor="middle" fill="#4338ca" font-size="17">.env stays local</text>
+
+    <path d="M660 327 H758" stroke="#64748b" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+
+    <rect x="777" y="248" width="214" height="158" rx="14" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+    <text x="884" y="296" text-anchor="middle" fill="#78350f" font-size="22" font-weight="700">Sapat</text>
+    <text x="884" y="329" text-anchor="middle" fill="#92400e" font-size="17">convert to MP3</text>
+    <text x="884" y="358" text-anchor="middle" fill="#92400e" font-size="17">--api lemonfox</text>
+
+    <path d="M884 421 V473" stroke="#64748b" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+
+    <rect x="777" y="482" width="214" height="42" rx="12" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+    <text x="884" y="510" text-anchor="middle" fill="#065f46" font-size="18" font-weight="700">transcript.txt</text>
+
+    <path d="M884 248 V214 H533 V248" stroke="#64748b" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+
+    <rect x="425" y="204" width="216" height="48" rx="12" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+    <text x="533" y="235" text-anchor="middle" fill="#9a3412" font-size="18" font-weight="700">Lemonfox STT API</text>
+  </g>
+
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#64748b"/>
+    </marker>
+  </defs>
+</svg>
