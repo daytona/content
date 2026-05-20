@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">Sapat Together AI transcription workflow in Daytona</title>
+  <desc id="desc">A workflow diagram showing a Daytona workspace, Sapat media conversion, Together AI transcription, and transcript review.</desc>
+  <rect width="1200" height="520" fill="#f7f9fc"/>
+  <rect x="70" y="85" width="220" height="150" rx="14" fill="#0f62fe"/>
+  <text x="180" y="145" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">Daytona</text>
+  <text x="180" y="181" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#ffffff">workspace</text>
+  <rect x="360" y="85" width="220" height="150" rx="14" fill="#198038"/>
+  <text x="470" y="134" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#ffffff">Sapat</text>
+  <text x="470" y="171" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#ffffff">convert media</text>
+  <text x="470" y="199" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#ffffff">to MP3</text>
+  <rect x="650" y="85" width="220" height="150" rx="14" fill="#7c3aed"/>
+  <text x="760" y="133" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff">Together AI</text>
+  <text x="760" y="170" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#ffffff">audio transcription</text>
+  <text x="760" y="198" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#ffffff">speech to text</text>
+  <rect x="940" y="85" width="220" height="150" rx="14" fill="#b28600"/>
+  <text x="1050" y="145" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#ffffff">Transcript</text>
+  <text x="1050" y="181" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#ffffff">review notes</text>
+  <path d="M300 160 H345" stroke="#263238" stroke-width="6" stroke-linecap="round"/>
+  <path d="M345 160 l-16 -12 v24 z" fill="#263238"/>
+  <path d="M590 160 H635" stroke="#263238" stroke-width="6" stroke-linecap="round"/>
+  <path d="M635 160 l-16 -12 v24 z" fill="#263238"/>
+  <path d="M880 160 H925" stroke="#263238" stroke-width="6" stroke-linecap="round"/>
+  <path d="M925 160 l-16 -12 v24 z" fill="#263238"/>
+  <rect x="110" y="310" width="980" height="94" rx="18" fill="#ffffff" stroke="#d7dee8" stroke-width="2"/>
+  <text x="600" y="350" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#1f2937">Provider routing stays explicit</text>
+  <text x="600" y="383" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#4b5563">Record TOGETHER_API_KEY, TOGETHER_MODEL, language, prompt, and quality settings without committing secrets.</text>
+</svg>
