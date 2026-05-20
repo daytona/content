@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="title desc">
+  <title id="title">Local Whisper transcription workflow in Daytona</title>
+  <desc id="desc">A Daytona workspace runs Sapat, converts source media to MP3, transcribes locally with faster-whisper, reviews the transcript, and exports downstream artifacts.</desc>
+  <rect width="960" height="420" fill="#f7f9fc"/>
+  <rect x="48" y="70" width="170" height="110" rx="12" fill="#ffffff" stroke="#26364f" stroke-width="2"/>
+  <text x="133" y="112" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#172033">Source media</text>
+  <text x="133" y="142" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#4b5a70">MP4, M4A, WAV</text>
+  <text x="133" y="164" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#4b5a70">inside workspace</text>
+
+  <rect x="278" y="70" width="170" height="110" rx="12" fill="#ffffff" stroke="#26364f" stroke-width="2"/>
+  <text x="363" y="112" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#172033">Sapat</text>
+  <text x="363" y="142" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#4b5a70">ffmpeg converts</text>
+  <text x="363" y="164" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#4b5a70">to MP3</text>
+
+  <rect x="508" y="70" width="170" height="110" rx="12" fill="#ffffff" stroke="#26364f" stroke-width="2"/>
+  <text x="593" y="112" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#172033">Local Whisper</text>
+  <text x="593" y="142" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#4b5a70">faster-whisper</text>
+  <text x="593" y="164" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#4b5a70">CPU or GPU</text>
+
+  <rect x="738" y="70" width="170" height="110" rx="12" fill="#ffffff" stroke="#26364f" stroke-width="2"/>
+  <text x="823" y="112" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#172033">Transcript</text>
+  <text x="823" y="142" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#4b5a70">reviewed TXT</text>
+  <text x="823" y="164" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#4b5a70">ready for handoff</text>
+
+  <path d="M225 125 H270" stroke="#2f6fed" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+  <path d="M455 125 H500" stroke="#2f6fed" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+  <path d="M685 125 H730" stroke="#2f6fed" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+
+  <rect x="148" y="255" width="665" height="85" rx="12" fill="#e8f1ff" stroke="#2f6fed" stroke-width="2"/>
+  <text x="480" y="290" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#172033">Why run it inside Daytona?</text>
+  <text x="480" y="320" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#334155">Pinned tools, repeatable environment, no remote audio upload, and review artifacts kept with the project.</text>
+
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#2f6fed"/>
+    </marker>
+  </defs>
+</svg>
