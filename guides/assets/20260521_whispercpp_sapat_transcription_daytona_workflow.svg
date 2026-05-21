@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="420" viewBox="0 0 1120 420" role="img" aria-labelledby="title desc">
+  <title id="title">Daytona, Sapat, and whisper.cpp transcription workflow</title>
+  <desc id="desc">A five step workflow from a recording in Daytona to a local whisper.cpp transcript and reviewed notes.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#335c67" />
+    </marker>
+    <style>
+      .panel { fill: #f8fafc; stroke: #335c67; stroke-width: 2; rx: 14; }
+      .accent { fill: #d9ed92; stroke: #335c67; stroke-width: 2; rx: 14; }
+      .title { font: 700 22px system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #12343b; }
+      .text { font: 500 15px system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #12343b; }
+      .small { font: 500 13px system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #335c67; }
+      .line { stroke: #335c67; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <rect width="1120" height="420" fill="#ffffff" />
+  <text x="56" y="58" class="title">Private transcription loop in a Daytona workspace</text>
+  <text x="56" y="84" class="small">Keep the recording, model, transcript, and validation commands in one reproducible environment.</text>
+
+  <rect x="56" y="132" width="170" height="130" class="panel" />
+  <text x="82" y="168" class="title">Recording</text>
+  <text x="82" y="200" class="text">Demo, call,</text>
+  <text x="82" y="222" class="text">or walkthrough</text>
+  <text x="82" y="246" class="small">Ignored by Git</text>
+
+  <path d="M232 198 H298" class="line" />
+
+  <rect x="310" y="132" width="170" height="130" class="accent" />
+  <text x="344" y="168" class="title">Sapat</text>
+  <text x="344" y="200" class="text">Normalize audio</text>
+  <text x="344" y="222" class="text">with ffmpeg</text>
+  <text x="344" y="246" class="small">MP3 to WAV</text>
+
+  <path d="M486 198 H552" class="line" />
+
+  <rect x="564" y="132" width="170" height="130" class="panel" />
+  <text x="594" y="168" class="title">whisper.cpp</text>
+  <text x="594" y="200" class="text">Local CLI</text>
+  <text x="594" y="222" class="text">and model file</text>
+  <text x="594" y="246" class="small">No API key</text>
+
+  <path d="M740 198 H806" class="line" />
+
+  <rect x="818" y="132" width="170" height="130" class="accent" />
+  <text x="854" y="168" class="title">Transcript</text>
+  <text x="854" y="200" class="text">Sidecar .txt</text>
+  <text x="854" y="222" class="text">beside media</text>
+  <text x="854" y="246" class="small">Review before sharing</text>
+
+  <rect x="310" y="310" width="678" height="58" class="panel" />
+  <text x="340" y="346" class="text">Validation: mocked subprocess tests, compile check, CLI help, and one short non-sensitive smoke recording.</text>
+</svg>
