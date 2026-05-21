@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+  <title id="title">Fireworks Sapat transcription workflow in Daytona</title>
+  <desc id="desc">A workflow diagram showing a Daytona workspace, Sapat, Fireworks AI transcription, and transcript review artifacts.</desc>
+  <rect width="1200" height="620" fill="#f7faf8"/>
+  <rect x="70" y="88" width="1060" height="420" rx="28" fill="#ffffff" stroke="#1f2937" stroke-width="3"/>
+  <text x="110" y="145" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700" fill="#111827">Fireworks transcription with Sapat in Daytona</text>
+  <text x="110" y="184" font-family="Inter, Arial, sans-serif" font-size="19" fill="#475569">Run the same media, command, and provider settings inside a reproducible workspace.</text>
+
+  <g transform="translate(105 250)">
+    <rect width="205" height="130" rx="18" fill="#e0f2fe" stroke="#0f766e" stroke-width="2"/>
+    <text x="28" y="47" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#0f172a">Media file</text>
+    <text x="28" y="79" font-family="Inter, Arial, sans-serif" font-size="16" fill="#334155">MP4, WAV, FLAC,</text>
+    <text x="28" y="103" font-family="Inter, Arial, sans-serif" font-size="16" fill="#334155">M4A, or MP3</text>
+  </g>
+
+  <path d="M330 315 H410" stroke="#334155" stroke-width="4" stroke-linecap="round"/>
+  <path d="M410 315 l-16 -11 v22 z" fill="#334155"/>
+
+  <g transform="translate(435 250)">
+    <rect width="205" height="130" rx="18" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+    <text x="28" y="47" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#0f172a">Daytona</text>
+    <text x="28" y="79" font-family="Inter, Arial, sans-serif" font-size="16" fill="#334155">Sapat runs with</text>
+    <text x="28" y="103" font-family="Inter, Arial, sans-serif" font-size="16" fill="#334155">local .env settings</text>
+  </g>
+
+  <path d="M660 315 H740" stroke="#334155" stroke-width="4" stroke-linecap="round"/>
+  <path d="M740 315 l-16 -11 v22 z" fill="#334155"/>
+
+  <g transform="translate(765 250)">
+    <rect width="205" height="130" rx="18" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+    <text x="28" y="47" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#0f172a">Fireworks AI</text>
+    <text x="28" y="79" font-family="Inter, Arial, sans-serif" font-size="16" fill="#334155">whisper-v3 or</text>
+    <text x="28" y="103" font-family="Inter, Arial, sans-serif" font-size="16" fill="#334155">whisper-v3-turbo</text>
+  </g>
+
+  <path d="M865 398 V452 H300 V410" fill="none" stroke="#334155" stroke-width="4" stroke-linecap="round"/>
+  <path d="M300 410 l-11 16 h22 z" fill="#334155"/>
+
+  <g transform="translate(160 430)">
+    <rect width="280" height="86" rx="16" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+    <text x="26" y="35" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700" fill="#0f172a">Transcript artifact</text>
+    <text x="26" y="61" font-family="Inter, Arial, sans-serif" font-size="15" fill="#334155">Review, redact, and commit notes only.</text>
+  </g>
+
+  <g transform="translate(760 430)">
+    <rect width="255" height="86" rx="16" fill="#f1f5f9" stroke="#64748b" stroke-width="2"/>
+    <text x="26" y="35" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700" fill="#0f172a">Validation loop</text>
+    <text x="26" y="61" font-family="Inter, Arial, sans-serif" font-size="15" fill="#334155">Run tests, check CLI help, inspect diff.</text>
+  </g>
+</svg>
