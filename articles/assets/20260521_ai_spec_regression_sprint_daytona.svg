@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+  <title id="title">AI spec regression sprint in Daytona</title>
+  <desc id="desc">A workflow diagram showing a clean Daytona workspace, Omni Engineer scouting, Claude Engineer reviewing, and a tested patch.</desc>
+  <rect width="960" height="520" fill="#f7f9fc"/>
+  <rect x="48" y="48" width="864" height="424" rx="18" fill="#ffffff" stroke="#d9e2ef" stroke-width="2"/>
+  <text x="480" y="92" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#152238">Spec-to-regression sprint in Daytona</text>
+  <text x="480" y="124" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#516070">Clean workspaces, runtime config, scoped prompts, verified tests</text>
+  <rect x="88" y="174" width="170" height="118" rx="12" fill="#e9f7ef" stroke="#6cc48a" stroke-width="2"/>
+  <text x="173" y="212" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#183a26">Bug spec</text>
+  <text x="173" y="241" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#2d5a3b">Observed behavior</text>
+  <text x="173" y="263" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#2d5a3b">Expected test result</text>
+  <path d="M258 233 H329" fill="none" stroke="#7d8da6" stroke-width="3"/>
+  <path d="M329 233 L315 224 V242 Z" fill="#7d8da6"/>
+  <rect x="344" y="158" width="208" height="150" rx="12" fill="#edf3ff" stroke="#7aa5ff" stroke-width="2"/>
+  <text x="448" y="198" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#19345f">Omni Engineer</text>
+  <text x="448" y="228" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#36547f">Scout the files</text>
+  <text x="448" y="250" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#36547f">Find the root cause</text>
+  <text x="448" y="272" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#36547f">Propose test plan</text>
+  <path d="M552 233 H623" fill="none" stroke="#7d8da6" stroke-width="3"/>
+  <path d="M623 233 L609 224 V242 Z" fill="#7d8da6"/>
+  <rect x="638" y="158" width="234" height="150" rx="12" fill="#fff5e8" stroke="#f4b45e" stroke-width="2"/>
+  <text x="755" y="198" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#5d3612">Claude Engineer</text>
+  <text x="755" y="228" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#714a22">Write regression test</text>
+  <text x="755" y="250" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#714a22">Review minimal patch</text>
+  <text x="755" y="272" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#714a22">Explain risk</text>
+  <path d="M755 308 V360 H520" fill="none" stroke="#7d8da6" stroke-width="3"/>
+  <path d="M520 360 L534 351 V369 Z" fill="#7d8da6"/>
+  <rect x="304" y="334" width="216" height="98" rx="12" fill="#f0fbff" stroke="#55b5c7" stroke-width="2"/>
+  <text x="412" y="373" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#174a54">Verified patch</text>
+  <text x="412" y="402" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#2e606a">pytest -q</text>
+  <text x="412" y="424" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#2e606a">git diff --check</text>
+  <rect x="88" y="350" width="158" height="66" rx="10" fill="#fff0f0" stroke="#ea7a7a" stroke-width="2"/>
+  <text x="167" y="378" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#6d2323">No secrets</text>
+  <text x="167" y="401" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#793535">Keys stay in env vars</text>
+  <path d="M246 383 H289" fill="none" stroke="#7d8da6" stroke-width="3"/>
+  <path d="M289 383 L275 374 V392 Z" fill="#7d8da6"/>
+</svg>
