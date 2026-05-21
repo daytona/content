@@ -1,0 +1,24 @@
+<svg width="960" height="260" viewBox="0 0 960 260" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Azure AI Speech Sapat Daytona workflow</title>
+  <desc id="desc">Daytona workspace runs Sapat, Sapat converts video to MP3, Azure AI Speech transcribes the audio, and Sapat writes a text file.</desc>
+  <rect width="960" height="260" rx="24" fill="#F8FAFC"/>
+  <rect x="42" y="74" width="170" height="96" rx="18" fill="#E0F2FE" stroke="#0284C7" stroke-width="2"/>
+  <rect x="282" y="74" width="170" height="96" rx="18" fill="#ECFDF5" stroke="#059669" stroke-width="2"/>
+  <rect x="522" y="74" width="170" height="96" rx="18" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2"/>
+  <rect x="762" y="74" width="156" height="96" rx="18" fill="#FFF7ED" stroke="#EA580C" stroke-width="2"/>
+  <path d="M222 122H270" stroke="#334155" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M262 114L270 122L262 130" stroke="#334155" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M462 122H510" stroke="#334155" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M502 114L510 122L502 130" stroke="#334155" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M702 122H750" stroke="#334155" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M742 114L750 122L742 130" stroke="#334155" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="127" y="112" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#0F172A">Daytona</text>
+  <text x="127" y="139" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#334155">clean workspace</text>
+  <text x="367" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#0F172A">Sapat CLI</text>
+  <text x="367" y="136" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#334155">convert video to MP3</text>
+  <text x="607" y="108" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#0F172A">Azure AI Speech</text>
+  <text x="607" y="136" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#334155">fast transcription</text>
+  <text x="840" y="112" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#0F172A">Transcript</text>
+  <text x="840" y="139" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#334155">saved as .txt</text>
+  <text x="480" y="218" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#475569">The same Sapat command works locally or in a reproducible Daytona workspace.</text>
+</svg>
