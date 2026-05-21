@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Sapat transcription flow with Daytona and NVIDIA ASR NIM</title>
+  <desc id="desc">A workflow diagram showing a Daytona workspace converting video to MP3, sending it to NVIDIA ASR NIM, and saving a text transcript.</desc>
+  <rect width="1280" height="720" fill="#111827"/>
+  <rect x="72" y="92" width="1136" height="536" rx="18" fill="#f8fafc"/>
+  <text x="110" y="154" fill="#111827" font-family="Arial, sans-serif" font-size="38" font-weight="700">Reproducible NVIDIA ASR workflow in Daytona</text>
+  <text x="112" y="198" fill="#4b5563" font-family="Arial, sans-serif" font-size="22">Sapat keeps the local video handling simple while the speech model runs behind a NIM endpoint.</text>
+
+  <g font-family="Arial, sans-serif">
+    <rect x="112" y="282" width="220" height="132" rx="14" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+    <text x="142" y="328" fill="#111827" font-size="24" font-weight="700">Video input</text>
+    <text x="142" y="365" fill="#374151" font-size="18">MP4 file or folder</text>
+    <text x="142" y="394" fill="#374151" font-size="18">inside workspace</text>
+
+    <rect x="404" y="282" width="220" height="132" rx="14" fill="#dcfce7" stroke="#15803d" stroke-width="3"/>
+    <text x="436" y="328" fill="#111827" font-size="24" font-weight="700">Sapat</text>
+    <text x="436" y="365" fill="#374151" font-size="18">ffmpeg MP3 pass</text>
+    <text x="436" y="394" fill="#374151" font-size="18">provider routing</text>
+
+    <rect x="696" y="282" width="220" height="132" rx="14" fill="#fef3c7" stroke="#d97706" stroke-width="3"/>
+    <text x="728" y="328" fill="#111827" font-size="24" font-weight="700">NVIDIA NIM</text>
+    <text x="728" y="365" fill="#374151" font-size="18">ASR transcription</text>
+    <text x="728" y="394" fill="#374151" font-size="18">Parakeet model</text>
+
+    <rect x="988" y="282" width="180" height="132" rx="14" fill="#fae8ff" stroke="#a21caf" stroke-width="3"/>
+    <text x="1020" y="328" fill="#111827" font-size="24" font-weight="700">Text file</text>
+    <text x="1020" y="365" fill="#374151" font-size="18">sidecar .txt</text>
+    <text x="1020" y="394" fill="#374151" font-size="18">review-ready</text>
+
+    <path d="M340 348h52" stroke="#111827" stroke-width="4" marker-end="url(#arrow)"/>
+    <path d="M632 348h52" stroke="#111827" stroke-width="4" marker-end="url(#arrow)"/>
+    <path d="M924 348h52" stroke="#111827" stroke-width="4" marker-end="url(#arrow)"/>
+
+    <rect x="210" y="482" width="860" height="74" rx="12" fill="#111827"/>
+    <text x="244" y="528" fill="#f9fafb" font-size="22">daytona create https://github.com/nkkko/sapat --code</text>
+  </g>
+
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2 2l8 4-8 4z" fill="#111827"/>
+    </marker>
+  </defs>
+</svg>
