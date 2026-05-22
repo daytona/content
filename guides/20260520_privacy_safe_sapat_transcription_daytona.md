@@ -83,6 +83,22 @@ python -m py_compile \
   src/sapat/transcription/azure.py
 ```
 
+Add a short provider-upload decision note before the first real transcription run.
+This keeps the review boundary explicit and gives you a local audit trail without adding private data to the repository.
+
+```bash
+cat > workspace/review/provider-upload-decision.md <<'EOF'
+# Provider upload decision
+
+- Provider: openai
+- Recording: workspace/recordings/customer-demo.mp4
+- Approved for provider upload: yes
+- Contains customer data: no
+- Contains credentials, payment data, or private identifiers: no
+- Allowed downstream artifact: redacted transcript only
+EOF
+```
+
 ## Step 2: Keep secrets and working files out of commits
 
 Create a local `.env` file for one transcription provider. The values below are placeholders. Replace them only inside your private workspace.
@@ -106,6 +122,7 @@ workspace/recordings/
 workspace/transcripts/
 workspace/review/*.txt
 workspace/review/SHA256SUMS
+*.mp3
 EOF
 ```
 
@@ -217,6 +234,15 @@ echo "redaction smoke test passed"
 
 Now review `workspace/review/customer-demo.redacted.txt` manually. Search for each real sensitive term you care about, plus common words that hint at private context: `password`, `token`, `secret`, `key`, `customer`, `email`, `phone`, `incident`, `host`, `domain`, and `account`.
 
+Compare the raw and redacted files locally before approving the output.
+The diff should show only expected masking or manual cleanup, not unrelated transcript rewrites.
+
+```bash
+diff -u \
+  workspace/transcripts/customer-demo.raw.txt \
+  workspace/review/customer-demo.redacted.txt | sed -n '1,160p'
+```
+
 ## Step 5: Create a review checklist
 
 Use a short checklist before any transcript leaves the workspace. The goal is not to turn transcription into a heavyweight compliance process. The goal is to make the safe path the default path.
@@ -227,6 +253,7 @@ Use a short checklist before any transcript leaves the workspace. The goal is no
 | Transcript exists | `test -s workspace/transcripts/customer-demo.raw.txt` | Raw transcript file is present for review |
 | Redaction file exists | `test -s workspace/review/customer-demo.redacted.txt` | Redacted file is non-empty |
 | Redaction script is smoke-tested | Run the synthetic transcript test above | Known sample email, phone, and token strings are masked |
+| Raw/redacted diff is reviewed | Run the local `diff -u` command | Changes are limited to expected masking and cleanup |
 | Common PII patterns are masked | Search the redacted file for email, phone, and token patterns | No obvious raw sensitive pattern remains |
 | Domain terms are reviewed | Search for your local sensitive term list | Private names are removed, generalized, or approved |
 | Artifact is reproducible | Save the Sapat command and provider choice in notes | Another engineer can repeat the run |
