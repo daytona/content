@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="520" viewBox="0 0 1120 520" role="img" aria-labelledby="title desc">
+  <title id="title">Offline Sapat transcription workflow with whisper.cpp in Daytona</title>
+  <desc id="desc">A workflow diagram showing a Daytona workspace, local audio conversion, whisper.cpp transcription, transcript review, and reusable text artifacts.</desc>
+  <defs>
+    <style>
+      .bg { fill: #f8fafc; }
+      .lane { fill: #ffffff; stroke: #d0d7de; stroke-width: 2; rx: 12; }
+      .card { fill: #eef6ff; stroke: #0969da; stroke-width: 2; rx: 10; }
+      .card2 { fill: #f6f8fa; stroke: #57606a; stroke-width: 2; rx: 10; }
+      .accent { fill: #fff8c5; stroke: #9a6700; stroke-width: 2; rx: 10; }
+      .text { font: 600 24px Arial, sans-serif; fill: #24292f; }
+      .small { font: 18px Arial, sans-serif; fill: #57606a; }
+      .arrow { stroke: #24292f; stroke-width: 3; fill: none; marker-end: url(#arrowhead); }
+    </style>
+    <marker id="arrowhead" markerWidth="12" markerHeight="8" refX="10" refY="4" orient="auto">
+      <path d="M0,0 L12,4 L0,8 z" fill="#24292f"/>
+    </marker>
+  </defs>
+  <rect class="bg" x="0" y="0" width="1120" height="520"/>
+  <rect class="lane" x="40" y="50" width="1040" height="420"/>
+  <text class="text" x="80" y="95">Daytona workspace boundary</text>
+  <text class="small" x="80" y="125">Audio, model files, commands, and transcripts stay in the same reproducible environment.</text>
+  <rect class="card" x="80" y="190" width="190" height="120"/>
+  <text class="text" x="118" y="235">Input media</text>
+  <text class="small" x="112" y="265">meeting.mp4</text>
+  <rect class="card2" x="330" y="190" width="190" height="120"/>
+  <text class="text" x="374" y="235">Sapat</text>
+  <text class="small" x="360" y="265">ffmpeg to WAV</text>
+  <rect class="accent" x="580" y="190" width="210" height="120"/>
+  <text class="text" x="615" y="235">whisper.cpp</text>
+  <text class="small" x="626" y="265">local GGML model</text>
+  <rect class="card2" x="850" y="190" width="190" height="120"/>
+  <text class="text" x="895" y="235">Transcript</text>
+  <text class="small" x="888" y="265">meeting.txt</text>
+  <path class="arrow" d="M270 250 H320"/>
+  <path class="arrow" d="M520 250 H570"/>
+  <path class="arrow" d="M790 250 H840"/>
+  <rect class="card2" x="220" y="355" width="270" height="70"/>
+  <text class="small" x="252" y="397">No cloud upload or API key</text>
+  <rect class="card2" x="610" y="355" width="300" height="70"/>
+  <text class="small" x="638" y="397">Review, summarize, and archive</text>
+</svg>
