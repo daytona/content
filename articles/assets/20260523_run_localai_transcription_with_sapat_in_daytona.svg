@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">LocalAI transcription workflow in Daytona</title>
+  <desc id="desc">A Daytona workspace runs Sapat, converts video to MP3, sends audio to LocalAI, and writes a transcript.</desc>
+  <rect width="1200" height="675" fill="#f7fafc"/>
+  <rect x="72" y="82" width="1056" height="511" rx="28" fill="#ffffff" stroke="#1f2937" stroke-width="3"/>
+  <text x="600" y="142" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="38" font-weight="700" fill="#111827">Private Video Transcription In A Daytona Workspace</text>
+  <text x="600" y="184" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="20" fill="#4b5563">Sapat prepares audio, LocalAI transcribes it, and the transcript stays in your workflow.</text>
+  <g font-family="Inter, Arial, sans-serif">
+    <rect x="124" y="269" width="188" height="126" rx="18" fill="#e0f2fe" stroke="#0369a1" stroke-width="3"/>
+    <text x="218" y="318" text-anchor="middle" font-size="24" font-weight="700" fill="#075985">MP4 Video</text>
+    <text x="218" y="354" text-anchor="middle" font-size="17" fill="#0c4a6e">Demo or meeting</text>
+    <rect x="374" y="252" width="210" height="160" rx="18" fill="#ecfdf5" stroke="#047857" stroke-width="3"/>
+    <text x="479" y="311" text-anchor="middle" font-size="25" font-weight="700" fill="#065f46">Sapat CLI</text>
+    <text x="479" y="348" text-anchor="middle" font-size="17" fill="#064e3b">ffmpeg to MP3</text>
+    <text x="479" y="376" text-anchor="middle" font-size="17" fill="#064e3b">--api localai</text>
+    <rect x="646" y="252" width="210" height="160" rx="18" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+    <text x="751" y="311" text-anchor="middle" font-size="25" font-weight="700" fill="#9a3412">LocalAI</text>
+    <text x="751" y="348" text-anchor="middle" font-size="17" fill="#7c2d12">/v1/audio/transcriptions</text>
+    <text x="751" y="376" text-anchor="middle" font-size="17" fill="#7c2d12">Self-hosted model</text>
+    <rect x="918" y="269" width="158" height="126" rx="18" fill="#f5f3ff" stroke="#6d28d9" stroke-width="3"/>
+    <text x="997" y="318" text-anchor="middle" font-size="24" font-weight="700" fill="#5b21b6">TXT</text>
+    <text x="997" y="354" text-anchor="middle" font-size="17" fill="#4c1d95">Validated transcript</text>
+    <path d="M320 332 H360" stroke="#111827" stroke-width="5" stroke-linecap="round"/>
+    <path d="M352 318 L370 332 L352 346" fill="none" stroke="#111827" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M592 332 H632" stroke="#111827" stroke-width="5" stroke-linecap="round"/>
+    <path d="M624 318 L642 332 L624 346" fill="none" stroke="#111827" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M864 332 H904" stroke="#111827" stroke-width="5" stroke-linecap="round"/>
+    <path d="M896 318 L914 332 L896 346" fill="none" stroke="#111827" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="206" y="472" width="788" height="54" rx="27" fill="#111827"/>
+    <text x="600" y="507" text-anchor="middle" font-size="19" fill="#ffffff">Configure with LOCALAI_BASE_URL, LOCALAI_MODEL, and optional LOCALAI_API_KEY</text>
+  </g>
+</svg>
