@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img" aria-labelledby="title desc">
+  <title id="title">Baidu Sapat transcription flow</title>
+  <desc id="desc">A Daytona workspace runs Sapat, converts a short video clip, sends audio to Baidu Speech Recognition, and saves a reviewed transcript.</desc>
+  <rect width="960" height="360" fill="#f7fafc"/>
+  <rect x="42" y="70" width="190" height="120" rx="10" fill="#ffffff" stroke="#1f2937" stroke-width="2"/>
+  <text x="137" y="118" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#111827">Daytona</text>
+  <text x="137" y="148" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#374151">Workspace</text>
+  <rect x="292" y="70" width="190" height="120" rx="10" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+  <text x="387" y="118" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#1d4ed8">Sapat</text>
+  <text x="387" y="148" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#374151">16 kHz MP3</text>
+  <rect x="542" y="70" width="190" height="120" rx="10" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+  <text x="637" y="118" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#b91c1c">Baidu</text>
+  <text x="637" y="148" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#374151">Speech API</text>
+  <rect x="742" y="220" width="178" height="86" rx="10" fill="#ffffff" stroke="#047857" stroke-width="2"/>
+  <text x="831" y="255" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#047857">Transcript</text>
+  <text x="831" y="281" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#374151">reviewed .txt</text>
+  <path d="M232 130 H292" stroke="#111827" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <path d="M482 130 H542" stroke="#111827" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <path d="M637 190 C650 255 700 263 742 263" stroke="#111827" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <text x="262" y="112" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#374151">video clip</text>
+  <text x="512" y="112" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#374151">API request</text>
+  <text x="690" y="241" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#374151">result</text>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2 2 L10 6 L2 10 Z" fill="#111827"/>
+    </marker>
+  </defs>
+</svg>
