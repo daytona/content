@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="title desc">
+  <title id="title">DeepInfra Sapat transcription flow in Daytona</title>
+  <desc id="desc">A four-step workflow from a Daytona sandbox to Sapat, DeepInfra Whisper inference, and transcript output.</desc>
+  <rect width="1200" height="640" fill="#f7f8fb"/>
+  <rect x="70" y="70" width="1060" height="500" rx="28" fill="#ffffff" stroke="#d9dee8" stroke-width="3"/>
+  <text x="100" y="130" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700" fill="#172033">DeepInfra transcription in a Daytona workspace</text>
+  <text x="100" y="168" font-family="Inter, Arial, sans-serif" font-size="18" fill="#536071">Repeatable sandbox, explicit credentials, provider-specific speech recognition.</text>
+
+  <g transform="translate(110 245)">
+    <rect width="210" height="160" rx="18" fill="#e9f4ff" stroke="#8cc6ff" stroke-width="2"/>
+    <circle cx="52" cy="52" r="24" fill="#2f80ed"/>
+    <path d="M40 53h24M52 41v24" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+    <text x="34" y="108" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700" fill="#172033">Daytona</text>
+    <text x="34" y="137" font-family="Inter, Arial, sans-serif" font-size="16" fill="#536071">sandbox runtime</text>
+  </g>
+
+  <g transform="translate(380 245)">
+    <rect width="210" height="160" rx="18" fill="#edf8ee" stroke="#89d49a" stroke-width="2"/>
+    <circle cx="52" cy="52" r="24" fill="#27ae60"/>
+    <path d="M42 55l8 8 18-24" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <text x="34" y="108" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700" fill="#172033">Sapat</text>
+    <text x="34" y="137" font-family="Inter, Arial, sans-serif" font-size="16" fill="#536071">media and CLI flow</text>
+  </g>
+
+  <g transform="translate(650 245)">
+    <rect width="210" height="160" rx="18" fill="#fff4e6" stroke="#f3bd72" stroke-width="2"/>
+    <circle cx="52" cy="52" r="24" fill="#f2994a"/>
+    <path d="M40 58c8-20 16-20 24 0M38 46c10-14 20-14 30 0" stroke="#ffffff" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <text x="34" y="108" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700" fill="#172033">DeepInfra</text>
+    <text x="34" y="137" font-family="Inter, Arial, sans-serif" font-size="16" fill="#536071">Whisper inference</text>
+  </g>
+
+  <g transform="translate(920 245)">
+    <rect width="210" height="160" rx="18" fill="#f2efff" stroke="#b5a7ff" stroke-width="2"/>
+    <circle cx="52" cy="52" r="24" fill="#7656d6"/>
+    <path d="M42 40h20l10 10v27H42zM62 40v12h10" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" fill="none"/>
+    <text x="34" y="108" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700" fill="#172033">Transcript</text>
+    <text x="34" y="137" font-family="Inter, Arial, sans-serif" font-size="16" fill="#536071">reviewable text file</text>
+  </g>
+
+  <g stroke="#78859a" stroke-width="4" stroke-linecap="round" fill="none">
+    <path d="M330 325h38"/>
+    <path d="M600 325h38"/>
+    <path d="M870 325h38"/>
+  </g>
+  <g fill="#78859a">
+    <path d="M368 325l-12-8v16z"/>
+    <path d="M638 325l-12-8v16z"/>
+    <path d="M908 325l-12-8v16z"/>
+  </g>
+
+  <rect x="100" y="465" width="1000" height="54" rx="14" fill="#172033"/>
+  <text x="126" y="499" font-family="Inter, Arial, sans-serif" font-size="18" fill="#ffffff">Command shape: sapat demo.mp4 --api deepinfra --language en --quality H</text>
+</svg>
