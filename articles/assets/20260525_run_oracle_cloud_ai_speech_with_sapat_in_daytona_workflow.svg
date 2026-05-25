@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+  <title id="title">Oracle Cloud AI Speech with Sapat in Daytona workflow</title>
+  <desc id="desc">A workflow diagram showing a Daytona workspace running Sapat, uploading audio to OCI Object Storage, creating an Oracle Cloud AI Speech job, reading the transcript, and saving the text output.</desc>
+  <rect width="1200" height="560" fill="#f8fafc"/>
+  <rect x="70" y="90" width="220" height="130" rx="14" fill="#2563eb"/>
+  <text x="180" y="145" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff">Daytona</text>
+  <text x="180" y="178" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#dbeafe">Workspace</text>
+  <rect x="370" y="90" width="220" height="130" rx="14" fill="#0f766e"/>
+  <text x="480" y="145" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff">Sapat</text>
+  <text x="480" y="178" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#ccfbf1">ffmpeg to MP3</text>
+  <rect x="670" y="90" width="220" height="130" rx="14" fill="#c2410c"/>
+  <text x="780" y="137" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff">OCI Object</text>
+  <text x="780" y="169" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff">Storage</text>
+  <rect x="970" y="90" width="170" height="130" rx="14" fill="#7c2d12"/>
+  <text x="1055" y="136" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#ffffff">Oracle AI</text>
+  <text x="1055" y="168" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#ffffff">Speech</text>
+  <rect x="520" y="335" width="260" height="110" rx="14" fill="#1e293b"/>
+  <text x="650" y="382" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff">Transcript JSON</text>
+  <text x="650" y="414" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" fill="#cbd5e1">converted to .txt output</text>
+  <path d="M290 155H370" stroke="#334155" stroke-width="5" marker-end="url(#arrow)"/>
+  <path d="M590 155H670" stroke="#334155" stroke-width="5" marker-end="url(#arrow)"/>
+  <path d="M890 155H970" stroke="#334155" stroke-width="5" marker-end="url(#arrow)"/>
+  <path d="M1055 220C1055 330 780 290 720 335" fill="none" stroke="#334155" stroke-width="5" marker-end="url(#arrow)"/>
+  <path d="M580 335C520 290 480 250 480 220" fill="none" stroke="#334155" stroke-width="5" marker-end="url(#arrow)"/>
+  <text x="330" y="130" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#334155">create workspace</text>
+  <text x="630" y="130" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#334155">upload audio</text>
+  <text x="930" y="130" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#334155">start job</text>
+  <text x="915" y="312" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#334155">poll task</text>
+  <text x="490" y="302" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#334155">read output</text>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#334155"/>
+    </marker>
+  </defs>
+</svg>
