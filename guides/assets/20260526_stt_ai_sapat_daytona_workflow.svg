@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">STT.ai Sapat workflow in Daytona</title>
+  <desc id="desc">A workflow diagram showing media files processed in a Daytona workspace by Sapat, sent to STT.ai, and saved as transcripts.</desc>
+  <rect width="1200" height="520" fill="#f7fafc"/>
+  <rect x="70" y="70" width="1060" height="380" rx="18" fill="#ffffff" stroke="#1f2937" stroke-width="3"/>
+  <text x="100" y="125" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#111827">Reproducible transcription workflow</text>
+  <text x="100" y="160" font-family="Arial, sans-serif" font-size="18" fill="#4b5563">Run Sapat inside Daytona, keep secrets local, and send only the prepared media file to STT.ai.</text>
+
+  <g font-family="Arial, sans-serif">
+    <rect x="105" y="225" width="185" height="110" rx="12" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+    <text x="136" y="267" font-size="22" font-weight="700" fill="#0c4a6e">Media input</text>
+    <text x="132" y="296" font-size="16" fill="#075985">MP4, MP3, WAV</text>
+
+    <path d="M310 280 H405" stroke="#374151" stroke-width="4" fill="none"/>
+    <path d="M405 280 L388 268 M405 280 L388 292" stroke="#374151" stroke-width="4" fill="none"/>
+
+    <rect x="425" y="205" width="245" height="150" rx="12" fill="#ecfdf5" stroke="#047857" stroke-width="2"/>
+    <text x="470" y="248" font-size="22" font-weight="700" fill="#065f46">Daytona workspace</text>
+    <text x="465" y="279" font-size="16" fill="#047857">Python venv + FFmpeg</text>
+    <text x="465" y="305" font-size="16" fill="#047857">Sapat --api sttai</text>
+
+    <path d="M690 280 H785" stroke="#374151" stroke-width="4" fill="none"/>
+    <path d="M785 280 L768 268 M785 280 L768 292" stroke="#374151" stroke-width="4" fill="none"/>
+
+    <rect x="805" y="205" width="185" height="150" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+    <text x="852" y="248" font-size="22" font-weight="700" fill="#7c2d12">STT.ai</text>
+    <text x="838" y="279" font-size="16" fill="#9a3412">/v1/transcribe</text>
+    <text x="835" y="305" font-size="16" fill="#9a3412">JSON, TXT, SRT</text>
+
+    <path d="M900 358 C900 410 745 410 670 345" stroke="#374151" stroke-width="4" fill="none"/>
+    <path d="M670 345 L690 348 M670 345 L679 363" stroke="#374151" stroke-width="4" fill="none"/>
+
+    <rect x="425" y="370" width="245" height="55" rx="12" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+    <text x="483" y="405" font-size="19" font-weight="700" fill="#312e81">Transcript saved locally</text>
+  </g>
+</svg>
