@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="430" viewBox="0 0 960 430" role="img" aria-labelledby="title desc">
+  <title id="title">Daytona Sapat xAI transcription workflow</title>
+  <desc id="desc">A workflow diagram showing a developer creating a Daytona workspace, configuring Sapat, sending audio to xAI Speech-to-Text, and reviewing transcript output.</desc>
+  <rect width="960" height="430" fill="#f8fafc"/>
+  <rect x="48" y="54" width="188" height="126" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="3"/>
+  <rect x="276" y="54" width="188" height="126" rx="8" fill="#ffffff" stroke="#0f766e" stroke-width="3"/>
+  <rect x="504" y="54" width="188" height="126" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="3"/>
+  <rect x="732" y="54" width="180" height="126" rx="8" fill="#ffffff" stroke="#c2410c" stroke-width="3"/>
+  <rect x="186" y="250" width="588" height="88" rx="8" fill="#ecfeff" stroke="#0891b2" stroke-width="2"/>
+  <path d="M236 117H272" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+  <path d="M264 109L276 117L264 125" fill="none" stroke="#334155" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M464 117H500" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+  <path d="M492 109L504 117L492 125" fill="none" stroke="#334155" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M692 117H728" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+  <path d="M720 109L732 117L720 125" fill="none" stroke="#334155" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M822 180V228C822 252 796 294 775 294" fill="none" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+  <path d="M780 283L775 294L787 296" fill="none" stroke="#334155" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M186 294C142 294 142 225 142 184" fill="none" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+  <path d="M134 196L142 184L150 196" fill="none" stroke="#334155" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="142" y="92" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#1e3a8a">Daytona</text>
+  <text x="142" y="124" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#334155">Create a clean</text>
+  <text x="142" y="146" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#334155">Python workspace</text>
+  <text x="370" y="92" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#134e4a">Sapat</text>
+  <text x="370" y="124" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#334155">Install provider</text>
+  <text x="370" y="146" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#334155">and load .env</text>
+  <text x="598" y="92" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#581c87">xAI STT</text>
+  <text x="598" y="124" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#334155">POST multipart</text>
+  <text x="598" y="146" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#334155">audio request</text>
+  <text x="822" y="92" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#7c2d12">Transcript</text>
+  <text x="822" y="124" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#334155">Text, words,</text>
+  <text x="822" y="146" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#334155">duration, speakers</text>
+  <text x="480" y="286" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#164e63">Review loop</text>
+  <text x="480" y="314" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#334155">Check output, tune language/keyterms, rerun without committing media or secrets</text>
+</svg>
