@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="420" viewBox="0 0 1120 420" role="img" aria-labelledby="title desc">
+  <title id="title">Sapat AssemblyAI transcription workflow in Daytona</title>
+  <desc id="desc">A Daytona workspace runs Sapat, converts video audio, uploads audio to AssemblyAI, polls for the transcript, and writes a local text file.</desc>
+  <rect width="1120" height="420" fill="#f8fafc"/>
+  <rect x="48" y="56" width="1024" height="308" rx="18" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="80" y="104" fill="#0f172a" font-family="Arial, sans-serif" font-size="28" font-weight="700">Daytona workspace</text>
+  <text x="80" y="136" fill="#475569" font-family="Arial, sans-serif" font-size="16">Secrets stay in .env, code and validation stay reproducible.</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="86" y="178" width="174" height="88" rx="12" fill="#e0f2fe" stroke="#0284c7"/>
+    <text x="116" y="214" fill="#075985" font-size="18" font-weight="700">Input media</text>
+    <text x="112" y="242" fill="#075985" font-size="14">MP4 or directory</text>
+    <path d="M260 222 H336" stroke="#334155" stroke-width="3" marker-end="url(#arrow)"/>
+    <rect x="336" y="178" width="174" height="88" rx="12" fill="#dcfce7" stroke="#16a34a"/>
+    <text x="384" y="214" fill="#166534" font-size="18" font-weight="700">Sapat</text>
+    <text x="364" y="242" fill="#166534" font-size="14">Convert + split</text>
+    <path d="M510 222 H586" stroke="#334155" stroke-width="3" marker-end="url(#arrow)"/>
+    <rect x="586" y="178" width="174" height="88" rx="12" fill="#fef3c7" stroke="#d97706"/>
+    <text x="626" y="214" fill="#92400e" font-size="18" font-weight="700">AssemblyAI</text>
+    <text x="614" y="242" fill="#92400e" font-size="14">Upload + poll job</text>
+    <path d="M760 222 H836" stroke="#334155" stroke-width="3" marker-end="url(#arrow)"/>
+    <rect x="836" y="178" width="174" height="88" rx="12" fill="#ede9fe" stroke="#7c3aed"/>
+    <text x="876" y="214" fill="#5b21b6" font-size="18" font-weight="700">Transcript</text>
+    <text x="872" y="242" fill="#5b21b6" font-size="14">Local .txt output</text>
+  </g>
+  <rect x="86" y="298" width="924" height="36" rx="8" fill="#f1f5f9"/>
+  <text x="110" y="322" fill="#334155" font-family="Arial, sans-serif" font-size="15">Review path: mocked provider tests, registry checks, CLI help, and markdown validation before opening the PR.</text>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#334155"/>
+    </marker>
+  </defs>
+</svg>
