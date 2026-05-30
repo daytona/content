@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" role="img" aria-labelledby="title desc">
+  <title id="title">AI test-review loop in Daytona</title>
+  <desc id="desc">A workflow diagram showing Daytona workspaces coordinating Omni Engineer, Claude Engineer, tests, and a pull request.</desc>
+  <rect width="1200" height="540" fill="#f8fafc"/>
+  <rect x="70" y="70" width="1060" height="400" rx="24" fill="#ffffff" stroke="#d0d7de" stroke-width="3"/>
+  <text x="100" y="128" fill="#111827" font-family="Arial, sans-serif" font-size="34" font-weight="700">Daytona workspace</text>
+  <text x="100" y="165" fill="#4b5563" font-family="Arial, sans-serif" font-size="19">One repository, one Dev Container, one repeatable verification surface</text>
+  <g fill="#ffffff" stroke="#2563eb" stroke-width="3">
+    <rect x="110" y="230" width="210" height="116" rx="14"/>
+    <rect x="375" y="230" width="210" height="116" rx="14"/>
+    <rect x="640" y="230" width="210" height="116" rx="14"/>
+    <rect x="905" y="230" width="160" height="116" rx="14"/>
+  </g>
+  <text x="143" y="279" fill="#111827" font-family="Arial, sans-serif" font-size="24" font-weight="700">Omni Engineer</text>
+  <text x="139" y="312" fill="#4b5563" font-family="Arial, sans-serif" font-size="17">Map files and draft</text>
+  <text x="154" y="334" fill="#4b5563" font-family="Arial, sans-serif" font-size="17">a test plan</text>
+  <text x="410" y="279" fill="#111827" font-family="Arial, sans-serif" font-size="24" font-weight="700">Claude Engineer</text>
+  <text x="407" y="312" fill="#4b5563" font-family="Arial, sans-serif" font-size="17">Review edge cases</text>
+  <text x="420" y="334" fill="#4b5563" font-family="Arial, sans-serif" font-size="17">and regressions</text>
+  <text x="710" y="279" fill="#111827" font-family="Arial, sans-serif" font-size="24" font-weight="700">Tests</text>
+  <text x="689" y="312" fill="#4b5563" font-family="Arial, sans-serif" font-size="17">Run checks in the</text>
+  <text x="714" y="334" fill="#4b5563" font-family="Arial, sans-serif" font-size="17">same shell</text>
+  <text x="951" y="279" fill="#111827" font-family="Arial, sans-serif" font-size="24" font-weight="700">PR</text>
+  <text x="937" y="312" fill="#4b5563" font-family="Arial, sans-serif" font-size="17">Ship with</text>
+  <text x="929" y="334" fill="#4b5563" font-family="Arial, sans-serif" font-size="17">evidence</text>
+  <g stroke="#0f172a" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M325 288 H366"/>
+    <path d="M355 278 L366 288 L355 298"/>
+    <path d="M590 288 H631"/>
+    <path d="M620 278 L631 288 L620 298"/>
+    <path d="M855 288 H896"/>
+    <path d="M885 278 L896 288 L885 298"/>
+  </g>
+  <rect x="235" y="386" width="730" height="48" rx="24" fill="#ecfeff" stroke="#0891b2" stroke-width="2"/>
+  <text x="280" y="417" fill="#0e7490" font-family="Arial, sans-serif" font-size="18" font-weight="700">API keys stay in Daytona environment variables, not in the repository</text>
+</svg>
