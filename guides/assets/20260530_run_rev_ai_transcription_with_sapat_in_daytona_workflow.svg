@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">Rev AI transcription workflow in Daytona</title>
+  <desc id="desc">A workflow showing Daytona workspace setup, Sapat conversion, Rev AI async transcription, polling, and transcript review.</desc>
+  <rect width="1200" height="520" fill="#f8fafc"/>
+  <rect x="64" y="72" width="1072" height="376" rx="18" fill="#ffffff" stroke="#d9e2ec" stroke-width="3"/>
+  <text x="96" y="122" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="700" fill="#102a43">Rev AI transcription with Sapat in Daytona</text>
+  <text x="96" y="160" font-family="Inter, Arial, sans-serif" font-size="17" fill="#486581">Use a reproducible workspace, submit audio as an async job, and review the generated transcript.</text>
+
+  <g font-family="Inter, Arial, sans-serif">
+    <rect x="96" y="220" width="180" height="112" rx="10" fill="#e0f2fe" stroke="#38bdf8" stroke-width="2"/>
+    <text x="124" y="264" font-size="20" font-weight="700" fill="#075985">Daytona</text>
+    <text x="124" y="294" font-size="15" fill="#075985">Clean workspace</text>
+
+    <rect x="344" y="220" width="180" height="112" rx="10" fill="#dcfce7" stroke="#22c55e" stroke-width="2"/>
+    <text x="376" y="264" font-size="20" font-weight="700" fill="#166534">Sapat</text>
+    <text x="376" y="294" font-size="15" fill="#166534">MP4 to MP3</text>
+
+    <rect x="592" y="220" width="180" height="112" rx="10" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
+    <text x="622" y="264" font-size="20" font-weight="700" fill="#92400e">Rev AI</text>
+    <text x="622" y="294" font-size="15" fill="#92400e">POST /jobs</text>
+
+    <rect x="840" y="220" width="200" height="112" rx="10" fill="#ede9fe" stroke="#8b5cf6" stroke-width="2"/>
+    <text x="872" y="264" font-size="20" font-weight="700" fill="#5b21b6">Transcript</text>
+    <text x="872" y="294" font-size="15" fill="#5b21b6">Poll, fetch, review</text>
+  </g>
+
+  <g stroke="#64748b" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M282 276H334"/>
+    <path d="M324 266l10 10-10 10"/>
+    <path d="M530 276h52"/>
+    <path d="M572 266l10 10-10 10"/>
+    <path d="M778 276h52"/>
+    <path d="M820 266l10 10-10 10"/>
+  </g>
+
+  <g font-family="Inter, Arial, sans-serif" font-size="15" fill="#334e68">
+    <text x="132" y="382">Local media fixture</text>
+    <text x="360" y="382">Provider: revai</text>
+    <text x="600" y="382">Job ID and status</text>
+    <text x="866" y="382">Plain text output</text>
+  </g>
+</svg>
