@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Sapat ElevenLabs Scribe transcription workflow in Daytona</title>
+  <desc id="desc">A Daytona workspace runs Sapat, converts media with FFmpeg, sends audio to ElevenLabs Scribe, and saves a reviewed transcript.</desc>
+  <rect width="960" height="540" fill="#f8fafc"/>
+  <rect x="56" y="78" width="196" height="126" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+  <text x="154" y="124" text-anchor="middle" fill="#1e3a8a" font-family="Arial, sans-serif" font-size="20" font-weight="700">Daytona</text>
+  <text x="154" y="154" text-anchor="middle" fill="#1e3a8a" font-family="Arial, sans-serif" font-size="15">Python workspace</text>
+  <text x="154" y="178" text-anchor="middle" fill="#1e3a8a" font-family="Arial, sans-serif" font-size="15">Secrets in .env</text>
+
+  <rect x="322" y="78" width="196" height="126" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="3"/>
+  <text x="420" y="124" text-anchor="middle" fill="#14532d" font-family="Arial, sans-serif" font-size="20" font-weight="700">Sapat</text>
+  <text x="420" y="154" text-anchor="middle" fill="#14532d" font-family="Arial, sans-serif" font-size="15">Convert media</text>
+  <text x="420" y="178" text-anchor="middle" fill="#14532d" font-family="Arial, sans-serif" font-size="15">Call provider</text>
+
+  <rect x="588" y="78" width="244" height="126" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="3"/>
+  <text x="710" y="124" text-anchor="middle" fill="#78350f" font-family="Arial, sans-serif" font-size="20" font-weight="700">ElevenLabs Scribe</text>
+  <text x="710" y="154" text-anchor="middle" fill="#78350f" font-family="Arial, sans-serif" font-size="15">Speech-to-text API</text>
+  <text x="710" y="178" text-anchor="middle" fill="#78350f" font-family="Arial, sans-serif" font-size="15">scribe_v2 model</text>
+
+  <rect x="184" y="312" width="244" height="116" rx="10" fill="#fae8ff" stroke="#a21caf" stroke-width="3"/>
+  <text x="306" y="356" text-anchor="middle" fill="#701a75" font-family="Arial, sans-serif" font-size="20" font-weight="700">Review Controls</text>
+  <text x="306" y="386" text-anchor="middle" fill="#701a75" font-family="Arial, sans-serif" font-size="15">Language, terms, speakers</text>
+
+  <rect x="532" y="312" width="244" height="116" rx="10" fill="#e0f2fe" stroke="#0369a1" stroke-width="3"/>
+  <text x="654" y="356" text-anchor="middle" fill="#075985" font-family="Arial, sans-serif" font-size="20" font-weight="700">Transcript Files</text>
+  <text x="654" y="386" text-anchor="middle" fill="#075985" font-family="Arial, sans-serif" font-size="15">Local TXT output</text>
+
+  <path d="M252 141H314" stroke="#334155" stroke-width="4" marker-end="url(#arrow)"/>
+  <path d="M518 141H580" stroke="#334155" stroke-width="4" marker-end="url(#arrow)"/>
+  <path d="M710 204C710 268 654 278 654 304" stroke="#334155" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+  <path d="M532 370H436" stroke="#334155" stroke-width="4" marker-end="url(#arrow)"/>
+  <path d="M306 312C306 252 402 240 420 204" stroke="#334155" stroke-width="4" fill="none" marker-end="url(#arrow)"/>
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10Z" fill="#334155"/>
+    </marker>
+  </defs>
+</svg>
