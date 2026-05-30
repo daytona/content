@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="430" viewBox="0 0 980 430" role="img" aria-labelledby="title desc">
+  <title id="title">Sapat IBM Watson Speech to Text workflow in Daytona</title>
+  <desc id="desc">A Daytona workspace converts source media to WAV, routes it through Sapat, sends it to IBM Watson Speech to Text, and stores reviewed transcript output.</desc>
+  <rect width="980" height="430" fill="#f8fafc"/>
+  <rect x="56" y="74" width="196" height="118" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+  <text x="154" y="116" text-anchor="middle" fill="#1e3a8a" font-family="Arial, sans-serif" font-size="20" font-weight="700">Daytona</text>
+  <text x="154" y="148" text-anchor="middle" fill="#1e3a8a" font-family="Arial, sans-serif" font-size="15">workspace</text>
+  <text x="154" y="172" text-anchor="middle" fill="#1e3a8a" font-family="Arial, sans-serif" font-size="15">.env + media</text>
+  <rect x="312" y="74" width="196" height="118" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="3"/>
+  <text x="410" y="116" text-anchor="middle" fill="#14532d" font-family="Arial, sans-serif" font-size="20" font-weight="700">Sapat</text>
+  <text x="410" y="148" text-anchor="middle" fill="#14532d" font-family="Arial, sans-serif" font-size="15">convert to WAV</text>
+  <text x="410" y="172" text-anchor="middle" fill="#14532d" font-family="Arial, sans-serif" font-size="15">provider registry</text>
+  <rect x="568" y="74" width="236" height="118" rx="8" fill="#ede9fe" stroke="#6d28d9" stroke-width="3"/>
+  <text x="686" y="112" text-anchor="middle" fill="#4c1d95" font-family="Arial, sans-serif" font-size="20" font-weight="700">IBM Watson</text>
+  <text x="686" y="144" text-anchor="middle" fill="#4c1d95" font-family="Arial, sans-serif" font-size="15">Speech to Text</text>
+  <text x="686" y="168" text-anchor="middle" fill="#4c1d95" font-family="Arial, sans-serif" font-size="15">POST /v1/recognize</text>
+  <rect x="335" y="268" width="310" height="88" rx="8" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+  <text x="490" y="305" text-anchor="middle" fill="#7c2d12" font-family="Arial, sans-serif" font-size="19" font-weight="700">Reviewed Transcript</text>
+  <text x="490" y="333" text-anchor="middle" fill="#7c2d12" font-family="Arial, sans-serif" font-size="15">plain text output + run notes</text>
+  <path d="M252 133h52" stroke="#334155" stroke-width="4" marker-end="url(#arrow)"/>
+  <path d="M508 133h52" stroke="#334155" stroke-width="4" marker-end="url(#arrow)"/>
+  <path d="M686 192v54c0 31-25 56-56 56" fill="none" stroke="#334155" stroke-width="4" marker-end="url(#arrow)"/>
+  <path d="M350 302c-55 0-100-45-100-100v-32" fill="none" stroke="#334155" stroke-width="4" stroke-dasharray="9 9"/>
+  <text x="286" y="246" fill="#475569" font-family="Arial, sans-serif" font-size="14">repeatable</text>
+  <text x="286" y="265" fill="#475569" font-family="Arial, sans-serif" font-size="14">workspace runs</text>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0l10 5-10 5z" fill="#334155"/>
+    </marker>
+  </defs>
+</svg>
