@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Daytona AI engineer rehearsal workflow</title>
+  <desc id="desc">A workflow showing Daytona workspaces connecting Omni Engineer, Claude Engineer, pull request changes, and regression evidence.</desc>
+  <rect width="1280" height="720" fill="#f6f8fb"/>
+  <rect x="72" y="72" width="1136" height="576" rx="28" fill="#ffffff" stroke="#d7dde8" stroke-width="2"/>
+  <text x="104" y="130" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700" fill="#172033">AI engineer upgrade rehearsal in Daytona</text>
+  <text x="104" y="170" font-family="Inter, Arial, sans-serif" font-size="18" fill="#546179">Keep credentials outside Git, run both assistants in isolated workspaces, and turn their output into reviewable evidence.</text>
+
+  <g transform="translate(112 242)">
+    <rect width="220" height="150" rx="18" fill="#e9f7f1" stroke="#83c5a6" stroke-width="2"/>
+    <text x="24" y="48" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#12382c">Daytona</text>
+    <text x="24" y="82" font-family="Inter, Arial, sans-serif" font-size="16" fill="#275246">workspace</text>
+    <text x="24" y="112" font-family="Inter, Arial, sans-serif" font-size="15" fill="#43675c">Dev Container</text>
+    <text x="24" y="136" font-family="Inter, Arial, sans-serif" font-size="15" fill="#43675c">env vars</text>
+  </g>
+
+  <g transform="translate(408 188)">
+    <rect width="250" height="128" rx="18" fill="#eef2ff" stroke="#8da2fb" stroke-width="2"/>
+    <text x="24" y="48" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#1f2a68">Omni Engineer</text>
+    <text x="24" y="82" font-family="Inter, Arial, sans-serif" font-size="16" fill="#47538e">map repository</text>
+    <text x="24" y="108" font-family="Inter, Arial, sans-serif" font-size="16" fill="#47538e">draft upgrade plan</text>
+  </g>
+
+  <g transform="translate(408 400)">
+    <rect width="250" height="128" rx="18" fill="#fff6e6" stroke="#f2bf68" stroke-width="2"/>
+    <text x="24" y="48" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#624516">Claude Engineer</text>
+    <text x="24" y="82" font-family="Inter, Arial, sans-serif" font-size="16" fill="#765b2a">challenge the plan</text>
+    <text x="24" y="108" font-family="Inter, Arial, sans-serif" font-size="16" fill="#765b2a">build test checklist</text>
+  </g>
+
+  <g transform="translate(742 242)">
+    <rect width="220" height="150" rx="18" fill="#edf8ff" stroke="#79bce6" stroke-width="2"/>
+    <text x="24" y="48" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#163955">Patch branch</text>
+    <text x="24" y="82" font-family="Inter, Arial, sans-serif" font-size="16" fill="#345e77">dependency bump</text>
+    <text x="24" y="108" font-family="Inter, Arial, sans-serif" font-size="16" fill="#345e77">source edits</text>
+    <text x="24" y="134" font-family="Inter, Arial, sans-serif" font-size="16" fill="#345e77">regression tests</text>
+  </g>
+
+  <g transform="translate(1034 242)">
+    <rect width="118" height="150" rx="18" fill="#f8eef8" stroke="#d99adc" stroke-width="2"/>
+    <text x="24" y="48" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#4b2252">PR</text>
+    <text x="24" y="82" font-family="Inter, Arial, sans-serif" font-size="16" fill="#68436b">notes</text>
+    <text x="24" y="108" font-family="Inter, Arial, sans-serif" font-size="16" fill="#68436b">tests</text>
+    <text x="24" y="134" font-family="Inter, Arial, sans-serif" font-size="16" fill="#68436b">risks</text>
+  </g>
+
+  <path d="M332 317 H394" stroke="#6b7280" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <path d="M332 317 C370 317 370 464 394 464" stroke="#6b7280" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <path d="M658 252 C704 252 704 296 730 302" stroke="#6b7280" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <path d="M658 464 C704 464 704 356 730 346" stroke="#6b7280" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <path d="M962 317 H1018" stroke="#6b7280" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+
+  <g transform="translate(112 580)">
+    <rect width="1040" height="34" rx="17" fill="#172033"/>
+    <text x="24" y="23" font-family="Inter, Arial, sans-serif" font-size="15" fill="#ffffff">Review loop: AI output is advisory. The trusted artifact is the branch, tests, PR notes, and reproducible Daytona workspace.</text>
+  </g>
+
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#6b7280"/>
+    </marker>
+  </defs>
+</svg>
