@@ -137,17 +137,14 @@ daytona create \
 Clone the two agents and the demo project:
 
 ```bash
-daytona exec contract-migration-lab -- \
-  git clone https://github.com/thefinalmilkman/omni-engineer.git \
-  /home/daytona/omni-engineer
+daytona exec contract-migration-lab \
+  "git clone https://github.com/thefinalmilkman/omni-engineer.git /home/daytona/omni-engineer"
 
-daytona exec contract-migration-lab -- \
-  git clone https://github.com/thefinalmilkman/claude-engineer.git \
-  /home/daytona/claude-engineer
+daytona exec contract-migration-lab \
+  "git clone https://github.com/thefinalmilkman/claude-engineer.git /home/daytona/claude-engineer"
 
-daytona exec contract-migration-lab -- \
-  git clone https://github.com/thefinalmilkman/daytona-api-contract-migration-demo.git \
-  /home/daytona/daytona-api-contract-migration-demo
+daytona exec contract-migration-lab \
+  "git clone https://github.com/thefinalmilkman/daytona-api-contract-migration-demo.git /home/daytona/daytona-api-contract-migration-demo"
 ```
 
 Create separate virtual environments. This keeps the two agents' dependency
@@ -155,26 +152,26 @@ sets from interfering with each other:
 
 ```bash
 daytona exec contract-migration-lab \
-  --cwd /home/daytona/omni-engineer -- python -m venv .venv
+  --cwd /home/daytona/omni-engineer "python -m venv .venv"
 
 daytona exec contract-migration-lab \
-  --cwd /home/daytona/omni-engineer -- \
-  .venv/bin/python -m pip install -r requirements.txt
+  --cwd /home/daytona/omni-engineer \
+  ".venv/bin/python -m pip install -r requirements.txt"
 
 daytona exec contract-migration-lab \
-  --cwd /home/daytona/claude-engineer -- python -m venv .venv
+  --cwd /home/daytona/claude-engineer "python -m venv .venv"
 
 daytona exec contract-migration-lab \
-  --cwd /home/daytona/claude-engineer -- \
-  .venv/bin/python -m pip install -r requirements.txt
+  --cwd /home/daytona/claude-engineer \
+  ".venv/bin/python -m pip install -r requirements.txt"
 
 daytona exec contract-migration-lab \
-  --cwd /home/daytona/daytona-api-contract-migration-demo -- \
-  python -m venv .venv
+  --cwd /home/daytona/daytona-api-contract-migration-demo \
+  "python -m venv .venv"
 
 daytona exec contract-migration-lab \
-  --cwd /home/daytona/daytona-api-contract-migration-demo -- \
-  .venv/bin/python -m pip install -r requirements.txt
+  --cwd /home/daytona/daytona-api-contract-migration-demo \
+  ".venv/bin/python -m pip install -r requirements.txt"
 ```
 
 ![API contract migration rehearsal flow](assets/20260603_guide_rehearse_api_contract_migrations_in_daytona_img1.svg)
@@ -230,8 +227,8 @@ After reviewing the proposed edits, run the tests from another terminal:
 
 ```bash
 daytona exec contract-migration-lab \
-  --cwd /home/daytona/daytona-api-contract-migration-demo -- \
-  .venv/bin/python -m pytest -q
+  --cwd /home/daytona/daytona-api-contract-migration-demo \
+  ".venv/bin/python -m pytest -q"
 ```
 
 The important result is not the number of changed lines. It is that the tests
@@ -291,17 +288,16 @@ Run a final whitespace check, test suite, and response inspection:
 
 ```bash
 daytona exec contract-migration-lab \
-  --cwd /home/daytona/daytona-api-contract-migration-demo -- \
-  git diff --check
+  --cwd /home/daytona/daytona-api-contract-migration-demo \
+  "git diff --check"
 
 daytona exec contract-migration-lab \
-  --cwd /home/daytona/daytona-api-contract-migration-demo -- \
-  .venv/bin/python -m pytest -q
+  --cwd /home/daytona/daytona-api-contract-migration-demo \
+  ".venv/bin/python -m pytest -q"
 
 daytona exec contract-migration-lab \
-  --cwd /home/daytona/daytona-api-contract-migration-demo -- \
-  .venv/bin/python -c \
-  "from app import app; print(app.test_client().get('/users/7').get_json())"
+  --cwd /home/daytona/daytona-api-contract-migration-demo \
+  ".venv/bin/python -c \"from app import app; print(app.test_client().get('/users/7').get_json())\""
 ```
 
 A successful migration should produce a payload shaped like this:
