@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img" aria-labelledby="title desc">
+  <title id="title">Sapat to ADR workflow</title>
+  <desc id="desc">A five step workflow from design review recording to Sapat transcription to ADR review.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#3b82f6" />
+    </marker>
+    <style>
+      .box { fill: #f8fafc; stroke: #0f172a; stroke-width: 2; rx: 14; }
+      .accent { fill: #dbeafe; stroke: #1d4ed8; stroke-width: 2; rx: 14; }
+      .label { font-family: Arial, sans-serif; font-size: 22px; font-weight: 700; fill: #0f172a; }
+      .note { font-family: Arial, sans-serif; font-size: 15px; fill: #334155; }
+      .arrow { stroke: #3b82f6; stroke-width: 4; fill: none; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect width="960" height="360" fill="#ffffff" />
+  <rect class="box" x="40" y="96" width="150" height="140" />
+  <text class="label" x="115" y="145" text-anchor="middle">Recording</text>
+  <text class="note" x="115" y="176" text-anchor="middle">Design review</text>
+  <text class="note" x="115" y="199" text-anchor="middle">or demo call</text>
+  <path class="arrow" d="M205 166 H285" />
+  <rect class="accent" x="300" y="96" width="150" height="140" />
+  <text class="label" x="375" y="145" text-anchor="middle">Daytona</text>
+  <text class="note" x="375" y="176" text-anchor="middle">Run Sapat in a</text>
+  <text class="note" x="375" y="199" text-anchor="middle">clean workspace</text>
+  <path class="arrow" d="M465 166 H545" />
+  <rect class="box" x="560" y="96" width="150" height="140" />
+  <text class="label" x="635" y="145" text-anchor="middle">Transcript</text>
+  <text class="note" x="635" y="176" text-anchor="middle">Sidecar text plus</text>
+  <text class="note" x="635" y="199" text-anchor="middle">review notes</text>
+  <path class="arrow" d="M725 166 H805" />
+  <rect class="accent" x="820" y="96" width="100" height="140" />
+  <text class="label" x="870" y="145" text-anchor="middle">ADR</text>
+  <text class="note" x="870" y="176" text-anchor="middle">Decision</text>
+  <text class="note" x="870" y="199" text-anchor="middle">record</text>
+  <rect x="250" y="280" width="460" height="42" fill="#eff6ff" stroke="#bfdbfe" rx="12" />
+  <text class="note" x="480" y="306" text-anchor="middle">Review for secrets, private names, evidence, owners, and status before sharing.</text>
+</svg>
