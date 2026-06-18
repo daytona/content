@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" fill="none">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#4A90D9"/>
+    </marker>
+    <linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#4285F4;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#34A853;stop-opacity:1"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="900" height="320" rx="12" fill="#F8F9FA" stroke="#E0E0E0" stroke-width="1"/>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="900" height="48" rx="12" fill="url(#headerGrad)"/>
+  <rect x="0" y="24" width="900" height="24" fill="url(#headerGrad)"/>
+  <text x="450" y="32" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="16" font-weight="bold">Sapat + Google Gemini Transcription Pipeline</text>
+
+  <!-- Step 1: Media File -->
+  <rect x="30" y="80" width="120" height="60" rx="8" fill="#E3F2FD" stroke="#4285F4" stroke-width="2"/>
+  <text x="90" y="105" text-anchor="middle" fill="#1A73E8" font-family="Arial, sans-serif" font-size="11" font-weight="bold">Media File</text>
+  <text x="90" y="122" text-anchor="middle" fill="#5F6368" font-family="Arial, sans-serif" font-size="10">.mp4 / .wav / .flac</text>
+
+  <!-- Arrow 1 -->
+  <line x1="150" y1="110" x2="190" y2="110" stroke="#4A90D9" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Step 2: ffmpeg -->
+  <rect x="190" y="80" width="120" height="60" rx="8" fill="#FFF3E0" stroke="#FB8C00" stroke-width="2"/>
+  <text x="250" y="105" text-anchor="middle" fill="#E65100" font-family="Arial, sans-serif" font-size="11" font-weight="bold">ffmpeg</text>
+  <text x="250" y="122" text-anchor="middle" fill="#5F6368" font-family="Arial, sans-serif" font-size="10">Convert to MP3</text>
+
+  <!-- Arrow 2 -->
+  <line x1="310" y1="110" x2="350" y2="110" stroke="#4A90D9" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Step 3: Sapat CLI -->
+  <rect x="350" y="80" width="120" height="60" rx="8" fill="#E8F5E9" stroke="#43A047" stroke-width="2"/>
+  <text x="410" y="105" text-anchor="middle" fill="#2E7D32" font-family="Arial, sans-serif" font-size="11" font-weight="bold">Sapat CLI</text>
+  <text x="410" y="122" text-anchor="middle" fill="#5F6368" font-family="Arial, sans-serif" font-size="10">Base64 encode</text>
+
+  <!-- Arrow 3 -->
+  <line x1="470" y1="110" x2="510" y2="110" stroke="#4A90D9" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Step 4: Gemini API -->
+  <rect x="510" y="70" width="160" height="80" rx="8" fill="#E8EAF6" stroke="#5C6BC0" stroke-width="2"/>
+  <text x="590" y="95" text-anchor="middle" fill="#283593" font-family="Arial, sans-serif" font-size="11" font-weight="bold">Gemini API</text>
+  <text x="590" y="112" text-anchor="middle" fill="#5F6368" font-family="Arial, sans-serif" font-size="10">generateContent</text>
+  <text x="590" y="128" text-anchor="middle" fill="#5F6368" font-family="Arial, sans-serif" font-size="10">gemini-2.0-flash</text>
+
+  <!-- Arrow 4 -->
+  <line x1="670" y1="110" x2="710" y2="110" stroke="#4A90D9" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Step 5: Transcript -->
+  <rect x="710" y="80" width="150" height="60" rx="8" fill="#F3E5F5" stroke="#AB47BC" stroke-width="2"/>
+  <text x="785" y="105" text-anchor="middle" fill="#7B1FA2" font-family="Arial, sans-serif" font-size="11" font-weight="bold">Transcript Output</text>
+  <text x="785" y="122" text-anchor="middle" fill="#5F6368" font-family="Arial, sans-serif" font-size="10">.txt file</text>
+
+  <!-- Environment Variables Box -->
+  <rect x="250" y="200" width="400" height="80" rx="8" fill="#FFF8E1" stroke="#FFB300" stroke-width="2"/>
+  <text x="450" y="225" text-anchor="middle" fill="#F57F17" font-family="Arial, sans-serif" font-size="12" font-weight="bold">Environment Configuration</text>
+  <text x="450" y="245" text-anchor="middle" fill="#5F6368" font-family="Arial, sans-serif" font-size="10">GOOGLE_API_KEY — Required for Gemini authentication</text>
+  <text x="450" y="262" text-anchor="middle" fill="#5F6368" font-family="Arial, sans-serif" font-size="10">GEMINI_API_KEY — Alternative alias for the same key</text>
+
+  <!-- Connection from env to Gemini -->
+  <line x1="450" y1="200" x2="590" y2="150" stroke="#FFB300" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrow)"/>
+
+  <!-- Footer -->
+  <text x="450" y="305" text-anchor="middle" fill="#9E9E9E" font-family="Arial, sans-serif" font-size="10">Sapat Provider: gemini | Model: gemini-2.0-flash | Max file size: 14 MB</text>
+</svg>
