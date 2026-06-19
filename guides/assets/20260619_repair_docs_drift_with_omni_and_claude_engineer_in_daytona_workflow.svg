@@ -1,0 +1,36 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Docs drift repair workflow in Daytona</title>
+  <desc id="desc">A Daytona workspace connects Omni Engineer, Claude Engineer, a demo repository, and a reviewed documentation patch.</desc>
+  <rect width="1280" height="720" fill="#f6f1e8"/>
+  <rect x="70" y="70" width="1140" height="580" rx="34" fill="#fffaf0" stroke="#1e293b" stroke-width="4"/>
+  <text x="110" y="130" font-family="Georgia, serif" font-size="42" fill="#1e293b">Docs drift repair inside Daytona</text>
+  <text x="112" y="170" font-family="Arial, sans-serif" font-size="20" fill="#475569">Map the mismatch, patch the docs, review the release path, and keep secrets outside the repo.</text>
+  <g font-family="Arial, sans-serif" font-size="20" fill="#0f172a">
+    <rect x="110" y="235" width="220" height="120" rx="18" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+    <text x="145" y="285">Daytona</text>
+    <text x="145" y="315">workspace</text>
+    <rect x="410" y="210" width="240" height="150" rx="18" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/>
+    <text x="445" y="265">Omni Engineer</text>
+    <text x="445" y="298">maps docs drift</text>
+    <rect x="720" y="210" width="240" height="150" rx="18" fill="#fee2e2" stroke="#dc2626" stroke-width="3"/>
+    <text x="755" y="265">Claude Engineer</text>
+    <text x="755" y="298">reviews patch</text>
+    <rect x="1010" y="235" width="150" height="120" rx="18" fill="#ede9fe" stroke="#7c3aed" stroke-width="3"/>
+    <text x="1040" y="285">Ready</text>
+    <text x="1040" y="315">PR</text>
+    <rect x="330" y="455" width="620" height="92" rx="18" fill="#fef3c7" stroke="#d97706" stroke-width="3"/>
+    <text x="370" y="510">Demo repo: mismatched command becomes corrected documentation</text>
+  </g>
+  <g stroke="#334155" stroke-width="4" fill="none" marker-end="url(#arrow)">
+    <path d="M330 295 H410"/>
+    <path d="M650 285 H720"/>
+    <path d="M960 295 H1010"/>
+    <path d="M530 360 V455"/>
+    <path d="M820 455 V360"/>
+  </g>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#334155"/>
+    </marker>
+  </defs>
+</svg>
