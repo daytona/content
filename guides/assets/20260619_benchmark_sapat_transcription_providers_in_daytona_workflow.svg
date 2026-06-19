@@ -1,0 +1,37 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">SAPAT provider benchmark workflow in Daytona</title>
+  <desc id="desc">One video clip is transcribed through multiple SAPAT providers in a Daytona workspace, then compared with a shared scorecard.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f7fbff" />
+      <stop offset="1" stop-color="#e0f0ec" />
+    </linearGradient>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2 2 L10 6 L2 10 Z" fill="#24786a" />
+    </marker>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)" />
+  <text x="70" y="82" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="700" fill="#1d3340">Benchmark SAPAT transcription providers in Daytona</text>
+  <text x="72" y="124" font-family="Segoe UI, Arial, sans-serif" font-size="20" fill="#49626e">Same video, same prompt, separate transcripts, one scorecard.</text>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="80" y="205" width="230" height="140" rx="16" fill="#ffffff" stroke="#79a69e" stroke-width="3" />
+    <text x="110" y="262" font-size="27" font-weight="700" fill="#1d3340">Input clip</text>
+    <text x="110" y="302" font-size="18" fill="#52656e">samples/demo.mp4</text>
+    <path d="M330 275 H390" stroke="#24786a" stroke-width="5" marker-end="url(#arrow)" />
+    <rect x="410" y="170" width="260" height="210" rx="16" fill="#ffffff" stroke="#79a69e" stroke-width="3" />
+    <text x="445" y="220" font-size="27" font-weight="700" fill="#1d3340">SAPAT runs</text>
+    <text x="445" y="262" font-size="19" fill="#52656e">--api openai</text>
+    <text x="445" y="296" font-size="19" fill="#52656e">--api groq</text>
+    <text x="445" y="330" font-size="19" fill="#52656e">--api azure</text>
+    <path d="M690 275 H750" stroke="#24786a" stroke-width="5" marker-end="url(#arrow)" />
+    <rect x="770" y="205" width="230" height="140" rx="16" fill="#ffffff" stroke="#79a69e" stroke-width="3" />
+    <text x="802" y="262" font-size="27" font-weight="700" fill="#1d3340">Transcripts</text>
+    <text x="802" y="302" font-size="18" fill="#52656e">provider-named .txt</text>
+    <path d="M1020 275 H1080" stroke="#24786a" stroke-width="5" marker-end="url(#arrow)" />
+    <rect x="1100" y="205" width="120" height="140" rx="16" fill="#ffffff" stroke="#79a69e" stroke-width="3" />
+    <text x="1122" y="262" font-size="24" font-weight="700" fill="#1d3340">Score</text>
+    <text x="1122" y="302" font-size="18" fill="#52656e">choose</text>
+    <rect x="130" y="445" width="1020" height="92" rx="18" fill="#ffffff" stroke="#c3d7d2" stroke-width="2" />
+    <text x="166" y="500" font-size="24" fill="#334b55">Keep .env, private recordings, generated transcripts, and payout details out of Git.</text>
+  </g>
+</svg>
