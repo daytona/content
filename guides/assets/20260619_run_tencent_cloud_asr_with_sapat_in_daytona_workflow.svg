@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="560" viewBox="0 0 1120 560" role="img" aria-labelledby="title desc">
+  <title id="title">Tencent Cloud ASR workflow with Sapat in Daytona</title>
+  <desc id="desc">A Daytona workspace runs Sapat, signs a Tencent Cloud ASR request, sends audio, and saves a transcript.</desc>
+  <rect width="1120" height="560" fill="#f7f9fc"/>
+  <rect x="60" y="80" width="250" height="120" rx="12" fill="#ffffff" stroke="#243b53" stroke-width="2"/>
+  <text x="185" y="130" font-family="Arial, sans-serif" font-size="24" text-anchor="middle" fill="#102a43">Daytona workspace</text>
+  <text x="185" y="164" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#52606d">Python, ffmpeg, Sapat</text>
+  <rect x="435" y="80" width="250" height="120" rx="12" fill="#ffffff" stroke="#1f6f8b" stroke-width="2"/>
+  <text x="560" y="124" font-family="Arial, sans-serif" font-size="24" text-anchor="middle" fill="#0b4f6c">Tencent provider</text>
+  <text x="560" y="158" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#52606d">Base64 + TC3 signature</text>
+  <rect x="810" y="80" width="250" height="120" rx="12" fill="#ffffff" stroke="#176b3a" stroke-width="2"/>
+  <text x="935" y="124" font-family="Arial, sans-serif" font-size="24" text-anchor="middle" fill="#14532d">Tencent Cloud ASR</text>
+  <text x="935" y="158" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#52606d">SentenceRecognition API</text>
+  <rect x="248" y="330" width="250" height="120" rx="12" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="373" y="374" font-family="Arial, sans-serif" font-size="24" text-anchor="middle" fill="#4c1d95">Transcript file</text>
+  <text x="373" y="408" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#52606d">Review, commit, hand off</text>
+  <rect x="623" y="330" width="250" height="120" rx="12" fill="#ffffff" stroke="#b45309" stroke-width="2"/>
+  <text x="748" y="374" font-family="Arial, sans-serif" font-size="24" text-anchor="middle" fill="#78350f">Validation loop</text>
+  <text x="748" y="408" font-family="Arial, sans-serif" font-size="16" text-anchor="middle" fill="#52606d">Mock tests + sample audio</text>
+  <path d="M310 140 H435" stroke="#334e68" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <path d="M685 140 H810" stroke="#334e68" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <path d="M935 200 C935 285 850 315 748 330" stroke="#334e68" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <path d="M623 390 H498" stroke="#334e68" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <path d="M373 330 C280 300 220 250 185 200" stroke="#334e68" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2 2 L10 6 L2 10 Z" fill="#334e68"/>
+    </marker>
+  </defs>
+</svg>
