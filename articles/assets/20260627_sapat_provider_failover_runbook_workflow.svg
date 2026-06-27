@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+  <title id="title">Sapat provider failover workflow</title>
+  <desc id="desc">A workflow showing media entering a Daytona workspace, Sapat conversion, provider failover, transcript QA, and handoff.</desc>
+  <rect width="1200" height="620" fill="#0f172a"/>
+  <rect x="60" y="70" width="1080" height="480" rx="28" fill="#111827" stroke="#334155" stroke-width="2"/>
+  <text x="90" y="125" fill="#f8fafc" font-family="Arial, sans-serif" font-size="34" font-weight="700">Sapat transcription failover runbook in Daytona</text>
+  <text x="90" y="160" fill="#cbd5e1" font-family="Arial, sans-serif" font-size="18">Keep setup, secrets, provider order, logs, and transcript review in one reproducible workspace.</text>
+
+  <g font-family="Arial, sans-serif">
+    <rect x="95" y="230" width="170" height="120" rx="18" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+    <text x="180" y="278" text-anchor="middle" fill="#e0f2fe" font-size="20" font-weight="700">Media</text>
+    <text x="180" y="310" text-anchor="middle" fill="#bae6fd" font-size="15">MP4 or audio</text>
+
+    <rect x="330" y="230" width="170" height="120" rx="18" fill="#1e293b" stroke="#a78bfa" stroke-width="2"/>
+    <text x="415" y="268" text-anchor="middle" fill="#ede9fe" font-size="20" font-weight="700">Daytona</text>
+    <text x="415" y="300" text-anchor="middle" fill="#ddd6fe" font-size="15">Python, FFmpeg,</text>
+    <text x="415" y="322" text-anchor="middle" fill="#ddd6fe" font-size="15">env vars</text>
+
+    <rect x="565" y="230" width="170" height="120" rx="18" fill="#1e293b" stroke="#34d399" stroke-width="2"/>
+    <text x="650" y="268" text-anchor="middle" fill="#dcfce7" font-size="20" font-weight="700">Sapat</text>
+    <text x="650" y="300" text-anchor="middle" fill="#bbf7d0" font-size="15">Convert, split,</text>
+    <text x="650" y="322" text-anchor="middle" fill="#bbf7d0" font-size="15">transcribe</text>
+
+    <rect x="800" y="200" width="230" height="170" rx="18" fill="#1e293b" stroke="#f59e0b" stroke-width="2"/>
+    <text x="915" y="240" text-anchor="middle" fill="#ffedd5" font-size="20" font-weight="700">Provider order</text>
+    <text x="915" y="276" text-anchor="middle" fill="#fed7aa" font-size="15">Groq / Cloudflare</text>
+    <text x="915" y="300" text-anchor="middle" fill="#fed7aa" font-size="15">LocalAI</text>
+    <text x="915" y="324" text-anchor="middle" fill="#fed7aa" font-size="15">whisper.cpp</text>
+
+    <rect x="330" y="410" width="170" height="90" rx="18" fill="#1e293b" stroke="#fb7185" stroke-width="2"/>
+    <text x="415" y="450" text-anchor="middle" fill="#ffe4e6" font-size="20" font-weight="700">Run logs</text>
+    <text x="415" y="476" text-anchor="middle" fill="#fecdd3" font-size="15">per attempt</text>
+
+    <rect x="565" y="410" width="170" height="90" rx="18" fill="#1e293b" stroke="#22c55e" stroke-width="2"/>
+    <text x="650" y="450" text-anchor="middle" fill="#dcfce7" font-size="20" font-weight="700">QA gate</text>
+    <text x="650" y="476" text-anchor="middle" fill="#bbf7d0" font-size="15">names, gaps, chunks</text>
+
+    <rect x="800" y="410" width="230" height="90" rx="18" fill="#1e293b" stroke="#eab308" stroke-width="2"/>
+    <text x="915" y="450" text-anchor="middle" fill="#fef9c3" font-size="20" font-weight="700">Handoff</text>
+    <text x="915" y="476" text-anchor="middle" fill="#fef08a" font-size="15">transcript plus metadata</text>
+  </g>
+
+  <g fill="none" stroke="#94a3b8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M265 290 H330"/>
+    <path d="M500 290 H565"/>
+    <path d="M735 290 H800"/>
+    <path d="M650 350 V410"/>
+    <path d="M800 455 H735"/>
+    <path d="M565 455 H500"/>
+    <path d="M915 370 V410"/>
+  </g>
+  <g fill="#94a3b8">
+    <path d="M330 290 l-12 -7 v14 z"/>
+    <path d="M565 290 l-12 -7 v14 z"/>
+    <path d="M800 290 l-12 -7 v14 z"/>
+    <path d="M650 410 l-7 -12 h14 z"/>
+    <path d="M735 455 l12 -7 v14 z"/>
+    <path d="M500 455 l12 -7 v14 z"/>
+    <path d="M915 410 l-7 -12 h14 z"/>
+  </g>
+</svg>
