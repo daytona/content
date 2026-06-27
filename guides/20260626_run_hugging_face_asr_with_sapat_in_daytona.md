@@ -25,7 +25,7 @@ adapter. The adapter sends audio to Hugging Face's routed automatic speech
 recognition endpoint and writes the returned transcript beside the source file.
 
 The companion Sapat implementation is available in
-[nibzard/sapat#72](https://github.com/nibzard/sapat/pull/72). While the pull
+[nibzard/sapat#73](https://github.com/nibzard/sapat/pull/73). While the pull
 request is under review, use the branch shown below. After it is merged, the
 same workflow can run from the upstream Sapat repository.
 
@@ -74,7 +74,7 @@ daytona create https://github.com/daxia778/sapat --code
 When the editor opens, check out the provider branch:
 
 ```bash
-git checkout codex/huggingface-provider
+git checkout feature/huggingface-provider
 ```
 
 If the provider has already been merged upstream, use the main repository
@@ -323,7 +323,7 @@ adapter is worth building.
 ## References
 
 - [Sapat repository](https://github.com/nibzard/sapat)
-- [Companion Sapat provider pull request](https://github.com/nibzard/sapat/pull/72)
+- [Companion Sapat provider pull request](https://github.com/nibzard/sapat/pull/73)
 - [Hugging Face automatic speech recognition task docs](https://huggingface.co/docs/inference-providers/en/tasks/automatic-speech-recognition)
 - [Hugging Face Inference Providers](https://huggingface.co/docs/inference-providers/en/index)
 - [Daytona documentation](https://www.daytona.io/docs/)
