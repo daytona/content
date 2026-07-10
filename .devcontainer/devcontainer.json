@@ -1,0 +1,14 @@
+{
+    "name": "Daytona AI Engineer",
+    "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+    "extensions": [
+        "ms-python.python",
+        "ms-vscode.cpptools",
+        "ms-vscode.cpptools-extension-pack"
+    ],
+    "settings": {
+        "terminal.integrated.shell.linux": "/bin/bash"
+    },
+    "remoteUser": "vscode",
+    "postCreateCommand": "sudo apt-get update && sudo apt-get install -y python3-pip && pip3 install -r requirements.txt"
+}
