@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-labelledby="title desc">
+  <title id="title">Offline transcription workflow with Daytona and Sapat</title>
+  <desc id="desc">A diagram showing video input, Daytona workspace, Sapat preprocessing, faster-whisper local inference, transcript output, and validation.</desc>
+  <rect width="1200" height="640" fill="#f8fafc"/>
+  <rect x="56" y="70" width="1088" height="500" rx="28" fill="#ffffff" stroke="#d7dde6" stroke-width="3"/>
+  <text x="88" y="132" font-family="Arial, sans-serif" font-size="38" font-weight="700" fill="#172033">Offline transcription in a Daytona workspace</text>
+  <text x="88" y="170" font-family="Arial, sans-serif" font-size="20" fill="#516174">Audio stays local while the provider, model, and validation are pinned in one reproducible setup.</text>
+  <g font-family="Arial, sans-serif" font-size="20" fill="#172033">
+    <rect x="88" y="245" width="190" height="126" rx="16" fill="#ecfdf3" stroke="#70c587" stroke-width="2"/>
+    <text x="116" y="292" font-weight="700">Video or audio</text>
+    <text x="116" y="326" fill="#3f5548">MP4, WAV, MP3</text>
+    <rect x="330" y="245" width="190" height="126" rx="16" fill="#eef6ff" stroke="#6aa9e9" stroke-width="2"/>
+    <text x="365" y="292" font-weight="700">Daytona</text>
+    <text x="360" y="326" fill="#42556f">Workspace</text>
+    <rect x="572" y="245" width="190" height="126" rx="16" fill="#fff7ed" stroke="#f0a35f" stroke-width="2"/>
+    <text x="612" y="292" font-weight="700">Sapat</text>
+    <text x="600" y="326" fill="#684f35">Preprocess</text>
+    <rect x="814" y="245" width="190" height="126" rx="16" fill="#f5f3ff" stroke="#9a8cf0" stroke-width="2"/>
+    <text x="842" y="292" font-weight="700">faster-whisper</text>
+    <text x="852" y="326" fill="#514673">Local model</text>
+    <rect x="451" y="430" width="298" height="92" rx="16" fill="#f1f5f9" stroke="#aeb8c6" stroke-width="2"/>
+    <text x="508" y="468" font-weight="700">Transcript output</text>
+    <text x="506" y="498" fill="#526174">Text file plus test evidence</text>
+  </g>
+  <g stroke="#526174" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M278 308h52"/>
+    <path d="M520 308h52"/>
+    <path d="M762 308h52"/>
+    <path d="M909 371c0 74-62 92-160 104"/>
+    <path d="M667 371c-5 55-36 82-83 92"/>
+  </g>
+  <g fill="#526174">
+    <path d="M326 296l18 12-18 12z"/>
+    <path d="M568 296l18 12-18 12z"/>
+    <path d="M810 296l18 12-18 12z"/>
+  </g>
+  <text x="88" y="560" font-family="Arial, sans-serif" font-size="18" fill="#65758b">No hosted STT call is required for the faster-whisper path. The only network use is dependency/model download during setup, which can be pinned or cached.</text>
+</svg>
