@@ -93,12 +93,13 @@ files.
 
 At the time of writing, the provider is in the companion
 [Sapat implementation PR](https://github.com/nibzard/sapat/pull/77), not the
-upstream default branch. Install the contributor branch at commit `4eef513` so
-that rebuilding the workspace does not silently follow later branch changes:
+upstream default branch. Install the contributor branch at commit
+`4eef5131cd1aefd1d6aa064d4b8962c3ce720018` so that rebuilding the workspace
+does not silently follow later branch changes:
 
 ```bash
 python -m pip install \
-  "sapat[speechbrain] @ git+https://github.com/franklincg/sapat.git@4eef513"
+  "sapat[speechbrain] @ git+https://github.com/franklincg/sapat.git@4eef5131cd1aefd1d6aa064d4b8962c3ce720018"
 ```
 
 The `speechbrain` extra installs SpeechBrain alongside Sapat. It does not add an
