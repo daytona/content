@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+  <title id="title">Local SpeechBrain transcription workflow in Daytona</title>
+  <desc id="desc">A five-step workflow from a Daytona workspace through Sapat and the SpeechBrain provider to a cached model and local transcript.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="280" rx="24" fill="#f8fafc"/>
+  <text x="600" y="45" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#0f172a">Private, repeatable transcription path</text>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <g fill="none" stroke="#475569" stroke-width="4" marker-end="url(#arrow)">
+      <path d="M 220 142 H 265"/>
+      <path d="M 450 142 H 495"/>
+      <path d="M 705 142 H 750"/>
+      <path d="M 930 142 H 975"/>
+    </g>
+    <g stroke-width="2">
+      <rect x="30" y="92" width="190" height="100" rx="14" fill="#e0f2fe" stroke="#0284c7"/>
+      <rect x="265" y="92" width="185" height="100" rx="14" fill="#ede9fe" stroke="#7c3aed"/>
+      <rect x="495" y="92" width="210" height="100" rx="14" fill="#dcfce7" stroke="#16a34a"/>
+      <rect x="750" y="92" width="180" height="100" rx="14" fill="#fef3c7" stroke="#d97706"/>
+      <rect x="975" y="92" width="195" height="100" rx="14" fill="#ffe4e6" stroke="#e11d48"/>
+    </g>
+    <g font-size="18" font-weight="700" fill="#0f172a">
+      <text x="125" y="137">Daytona</text>
+      <text x="125" y="162">workspace</text>
+      <text x="357" y="149">Sapat</text>
+      <text x="600" y="137">SpeechBrain</text>
+      <text x="600" y="162">provider</text>
+      <text x="840" y="137">Cached</text>
+      <text x="840" y="162">model</text>
+      <text x="1072" y="137">Local</text>
+      <text x="1072" y="162">transcript</text>
+    </g>
+    <text x="600" y="235" font-size="16" fill="#475569">Audio stays on the inference path after required packages and model assets are available.</text>
+  </g>
+</svg>
