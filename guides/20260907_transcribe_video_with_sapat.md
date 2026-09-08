@@ -25,7 +25,9 @@ and [upstream PR #79](https://github.com/nibzard/sapat/pull/79).
 > Validation status: the provider tests and wheel installation described here
 > were executed locally on Windows, in Linux CI with Python 3.10 and 3.12,
 > and inside a Daytona sandbox with Python 3.14.4. All 190 tests passed in the
-> Daytona run. A live Deepgram transcription remains to be validated.
+> Daytona run. A live Deepgram transcription also passed locally on Windows
+> using free account credit. The Daytona live request failed with a connection
+> reset; its network access remains unresolved. These are separate results.
 > Offline tests do not measure speech recognition accuracy.
 
 ## What the pipeline does
@@ -276,6 +278,34 @@ makes it possible to identify which step introduced a change. This provider
 does not support correction, and Sapat reports that limitation if requested.
 
 ## Troubleshoot by boundary
+
+### Live validation result and sandbox network access
+
+On 8 September 2026, the full CLI at revision
+`7a9bdfb707566224f7681e397bbb64013d4d4dc6` converted an original synthetic MP4,
+sent its audio to Deepgram with `--model nova-3 --language en`, and saved a
+text file on Windows. The returned text matched the recording's source text:
+
+> This is a short synthetic recording for a transcription test. The package
+> converts video to audio and saves the recognized words in a text file.
+
+This establishes one successful end-to-end example, not a general accuracy
+benchmark. The key was supplied only to the test process and was not committed.
+
+The same CLI invocation inside Daytona converted the video but failed during
+the API request with `ConnectionResetError(104, 'Connection reset by peer')`.
+Daytona's [network limits](https://www.daytona.io/docs/en/network-limits/)
+restrict outbound access on Tier 1 and Tier 2; Deepgram was not listed in the
+published allowlist when checked. This is a likely explanation, not a confirmed
+diagnosis of that individual request. Support has been asked about a supported
+no-cost way to reach the endpoint. The sandbox was stopped after validation.
+
+Before attempting the live command in a sandbox, verify that its network policy
+allows `api.deepgram.com`. A passing offline test suite does not establish that
+an external service is reachable. Do not repeatedly upload the recording when
+the environment cannot reach the service.
+
+### Other failures
 
 If the provider is unavailable, confirm the environment variable exists in the
 same process that starts Sapat. Restart the command after changing it because
