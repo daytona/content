@@ -23,9 +23,9 @@ for a real transcription. The implementation is available in
 and [upstream PR #79](https://github.com/nibzard/sapat/pull/79).
 
 > Validation status: the provider tests and wheel installation described here
-> were executed locally on Windows. A live Deepgram transcription and a run
-> inside a Daytona sandbox remain to be validated. Do not interpret the offline
-> test results as a measurement of speech recognition accuracy.
+> were executed locally on Windows and in Linux CI with Python 3.10 and 3.12.
+> A live Deepgram transcription and a run inside a Daytona sandbox remain to
+> be validated. Offline tests do not measure speech recognition accuracy.
 
 ## What the pipeline does
 
@@ -111,7 +111,7 @@ python -m pytest tests/test_deepgram.py -q
 ```
 
 The implementation revision used for the local checks is
-`e118d921b11086691a81f81925815b17fba40710`. Record the revision you actually
+`7a9bdfb707566224f7681e397bbb64013d4d4dc6`. Record the revision you actually
 run rather than assuming a branch will remain unchanged. Keep the environment
 and dependency information with your results when reporting a problem.
 
@@ -208,10 +208,13 @@ the top-level package and its subpackages.
 Build a wheel:
 
 ```bash
-python -m build --wheel
+python -m build --wheel --outdir validation-wheel
 ```
 
-Install that wheel into a separate environment and run the command from outside
+The repository contains archived wheels in `dist`, so use the new output
+directory and avoid installing every wheel from `dist/*.whl`.
+
+Install the new wheel into a separate environment and run the command from outside
 the source checkout. Check that `sapat.providers.deepgram` imports successfully.
 If you test discovery, use an obviously fake test key and do not invoke
 transcription. Discovery checks configuration availability; it does not validate
@@ -220,6 +223,10 @@ credentials against the service.
 The local validation built the wheel, installed it into a separate directory,
 confirmed imports resolved from that installation, and discovered Deepgram in
 a fresh process. This catches the omission that an editable-only test misses.
+The [Linux CI run](https://github.com/honanevan/sapat/actions/runs/34167025609)
+also passed all 14 provider contract tests on both Python 3.10 and 3.12, then
+built and installed the wheel and checked discovery and CLI help outside the
+checkout. The discovery step supplies a dummy key without sending a request.
 
 ## Transcribe a disposable recording copy
 
