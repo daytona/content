@@ -23,9 +23,10 @@ for a real transcription. The implementation is available in
 and [upstream PR #79](https://github.com/nibzard/sapat/pull/79).
 
 > Validation status: the provider tests and wheel installation described here
-> were executed locally on Windows and in Linux CI with Python 3.10 and 3.12.
-> A live Deepgram transcription and a run inside a Daytona sandbox remain to
-> be validated. Offline tests do not measure speech recognition accuracy.
+> were executed locally on Windows, in Linux CI with Python 3.10 and 3.12,
+> and inside a Daytona sandbox with Python 3.14.4. All 190 tests passed in the
+> Daytona run. A live Deepgram transcription remains to be validated.
+> Offline tests do not measure speech recognition accuracy.
 
 ## What the pipeline does
 
@@ -122,12 +123,32 @@ Daytona provides an isolated environment for running the project. Its current
 and sandbox creation. Follow that documentation for your installation; older
 Sapat README examples use a different generation of the Daytona CLI.
 
-Create a sandbox through your Daytona installation, open its terminal, and run
-the same clone, virtual-environment, installation, and test commands above.
-Check `python --version` and `ffmpeg -version` before attempting media conversion.
-If FFmpeg is absent, install it through the sandbox image's package manager or
-include it in your prepared image. Python package installation alone does not
-install that executable.
+In the Daytona dashboard, open **Sandboxes**, choose **Create Sandbox**, and
+give it a descriptive name such as `sapat-guide-validation`. The validation
+run used the default `daytonaio/sandbox:0.8.0` snapshot in the EU region with
+one vCPU, 1 GiB RAM, and 3 GiB disk. Keep HTTP previews private and set an
+auto-stop interval; this run used ten minutes, with auto-archive also set to
+ten minutes. Check your wallet before creating resources. Our account showed
+free credits and no payment card; that is an observation, not a guarantee of
+the current signup offer for every reader.
+
+Open the new sandbox's **Terminal** tab. Its **Open in new tab** link provides
+a larger terminal. Create a disposable working directory, then run the same
+clone, virtual-environment, installation, and test commands above:
+
+```bash
+mkdir -p /tmp/sapat-validation
+cd /tmp/sapat-validation
+python --version
+git --version
+ffmpeg -version
+```
+
+The 8 September 2026 run used Python 3.14.4 and Git 2.53.0; FFmpeg was already
+available at `/usr/bin/ffmpeg`. The provider suite passed all 14 tests and the
+full suite passed all 190 tests. If FFmpeg is absent from your image, install
+it through the image's package manager. Python package installation alone does
+not install that executable.
 
 Start with the offline tests. They establish whether the Python package imports
 and whether the provider constructs the expected requests. Only after those
@@ -213,6 +234,13 @@ python -m build --wheel --outdir validation-wheel
 
 The repository contains archived wheels in `dist`, so use the new output
 directory and avoid installing every wheel from `dist/*.whl`.
+
+Inside Daytona, the new wheel was also installed into a second virtual
+environment at `/tmp/sapat-installed-wheel`. From `/tmp`, provider discovery
+with a dummy `DEEPGRAM_API_KEY=test-only-key` returned `DeepgramProvider`, and
+`sapat --help` displayed the CLI options. This checks the installed package
+without relying on imports from the source directory. FFmpeg 7.1.3 was
+available separately in the sandbox.
 
 Install the new wheel into a separate environment and run the command from outside
 the source checkout. Check that `sapat.providers.deepgram` imports successfully.
