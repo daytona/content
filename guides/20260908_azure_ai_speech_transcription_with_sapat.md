@@ -4,13 +4,11 @@ description:
   'Run Sapat in a Daytona sandbox and transcribe audio through the Azure AI
   Speech short-audio REST API.'
 date: 2026-09-08
-author: 'GoodGuyPeci Design'
+author: 'Petar Ivanov'
 tags: ['Daytona', 'Sapat', 'Azure AI Speech', 'speech-to-text']
 ---
 
 # Azure AI Speech Transcription with Sapat
-
-## Introduction
 
 Sapat gives one command-line interface to several transcription services. That
 is useful when an application needs to change providers without rewriting its
@@ -26,7 +24,7 @@ transcription, and check the output. The sandbox keeps the setup away from your
 main machine, which makes it easier to repeat the same work or discard it when
 you are finished.
 
-![Audio moving from a Daytona sandbox through Sapat and Azure AI Speech to a transcript](assets/20260908_azure_ai_speech_sapat_daytona_img1.png)
+![Daytona sandbox runs Sapat, which sends converted audio to Azure AI Speech and saves the returned text as sample.txt in the sandbox](assets/20260908_azure_ai_speech_sapat_daytona_img1.png)
 
 ## TL;DR
 
@@ -45,7 +43,12 @@ Have these ready before opening a terminal:
 | Daytona account and API key | Creates and controls the isolated sandbox. |
 | Daytona CLI | Runs sandbox commands from your computer. |
 | Azure subscription and Speech resource | Supplies the transcription service, key, and endpoint. |
-| Short audio or video sample | Gives you a known input for the first test. |
+| A copy of a short MP4 with speech | Gives you a known input for the first test. |
+
+Use Bash for the commands with `\` line continuations, including when running
+them from Windows through WSL or Git Bash. The installer command below is the
+one exception: run it in PowerShell. Commands after `daytona ssh` run inside the
+Linux sandbox.
 
 Microsoft limits a direct short-audio request to 60 seconds. The provider asks
 Sapat for 16 kHz mono WAV audio and uses a conservative 1.8 MB chunk size, which
@@ -93,9 +96,7 @@ Create a named sandbox in the European region:
 daytona create --name sapat-azure-speech --target eu
 ```
 
-The command prints the sandbox identifier, an SSH command, and a web-terminal
-address. The name makes later commands easier to read. Confirm that Daytona
-started it:
+The name makes later commands easier to read. Confirm that Daytona started it:
 
 ```bash
 daytona info sapat-azure-speech
@@ -170,7 +171,7 @@ AZURE_SPEECH_RESPONSE_FORMAT=detailed
 AZURE_SPEECH_PROFANITY=masked
 ```
 
-Sapat's `.gitignore` already excludes `.env`, audio, video, and transcript files.
+Sapat's `.gitignore` excludes `.env`, MP4, MP3, WAV, and TXT files.
 Still run `git status --short` before every push. The command should not show
 `.env` or your sample media.
 
@@ -188,8 +189,15 @@ If the media is already in a repository the sandbox can clone, place it under
 `workspace/sapat` and skip this step. Keep private recordings out of public Git
 history.
 
-For a local file, the Daytona Python SDK can upload it directly. Run this small
-helper on your own computer, where `sample.mp4` exists:
+For a local file, the Daytona Python SDK can upload it directly. Open a second
+terminal on your own computer, leaving the SSH session open. Install the SDK
+with `python -m pip install daytona`. Set the
+[`DAYTONA_API_KEY` environment variable](../definitions/20241126_definition_environment_variables.md)
+in that terminal to the same key used for the CLI. The SDK needs its own environment
+configuration; a successful CLI login does not configure this Python process.
+
+Save the following as `upload_sample.py` alongside `sample.mp4`, then run
+`python upload_sample.py` from that directory:
 
 ```python
 from pathlib import Path
@@ -204,17 +212,19 @@ sandbox.fs.upload_file(
 )
 ```
 
-Install the SDK locally with `pip install daytona` if needed. The upload goes to
-the sandbox file system and does not add the recording to Git. For the first
-test, choose a clear 10-to-20-second clip whose words you already know. That
-makes a language or audio-format problem obvious.
+The upload goes to the sandbox file system and does not add the recording to
+Git. For the first test, choose a clear 10-to-20-second clip whose words you
+already know. Use a copy named `sample.mp4`, with no existing `sample.wav` or
+`sample.txt` beside it. This branch reuses and then removes a same-named WAV
+file, and overwrites a same-named transcript. Do not use your only copy of a
+recording as the test input.
 
 ## Step 5: Run the transcription
 
-From the SSH session, activate the virtual environment and run Sapat:
+Return to the SSH session, which is still in `workspace/sapat` from Step 3.
+Activate the virtual environment and run Sapat:
 
 ```bash
-cd workspace/sapat
 . .venv/bin/activate
 sapat sample.mp4 --provider azure_speech --language en-US
 ```
@@ -228,7 +238,9 @@ expects. It then sends the bytes to the resource endpoint with the language and
 response format as query parameters. A successful response becomes
 `sample.txt`, and the temporary converted WAV file is removed.
 
-Read the output and check that no temporary media was staged for Git:
+Read the output and compare it with the words in your clip. A created text file
+alone does not tell you whether the transcription is accurate. Also check that
+no temporary media was staged for Git:
 
 ```bash
 cat sample.txt
@@ -258,9 +270,11 @@ python -m pytest tests/providers/test_group_e.py tests/test_registry.py \
   tests/test_cli.py tests/test_base.py -q
 ```
 
-At the time of writing, that focused set contains 36 passing tests. These tests
-prove the client behavior, while the real sample proves that your Azure key,
-endpoint, account, and media all work together.
+These tests check client behavior against simulated responses. They do not
+verify Azure credentials, service availability, or recognition accuracy. A
+successful request with your sample is a separate check that the key, endpoint,
+account, and media work together; listening and comparing the words checks the
+transcript itself.
 
 ## Common issues and troubleshooting
 
@@ -292,10 +306,12 @@ test with a short recording whose contents are known.
 
 ### A long recording fails on one chunk
 
-The short-audio endpoint is intentionally limited. Check that FFmpeg and
-`ffprobe` are installed, then try a shorter source. For large recordings or
-production queues, Azure's fast or batch transcription APIs are a better fit
-than the direct short-audio route.
+Check that FFmpeg and `ffprobe` are installed, then try a shorter source. Inspect
+the output for `[Chunk N transcription failed]` markers: this branch can write
+a transcript even when individual chunks fail. Keep the original recording so
+you can retry those sections. If your application regularly processes long
+recordings, review Microsoft's fast and batch transcription options in the
+[Speech API documentation](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/rest-speech-to-text-short).
 
 ## Clean up when finished
 
@@ -316,11 +332,11 @@ daytona delete sapat-azure-speech
 
 ## Conclusion
 
-You now have a repeatable path from a clean Daytona sandbox to an Azure AI
-Speech transcript. Sapat owns the media conversion, chunking, request, and text
-file; Daytona owns the disposable environment; Azure performs recognition. The
-separation makes failures easier to locate and lets the same Sapat command move
-between providers without rebuilding the rest of the workflow.
+The workflow has three parts to check when something goes wrong: Daytona runs
+the environment, Sapat converts the media and saves the result, and Azure AI
+Speech recognizes the words. Start with a short clip, compare the transcript
+with what you hear, then try a longer recording and inspect every failed-chunk
+marker before using the text elsewhere.
 
 ## References
 
@@ -328,5 +344,6 @@ between providers without rebuilding the rest of the workflow.
 - [Azure AI Speech provider PR](https://github.com/nibzard/sapat/pull/80)
 - [Microsoft short-audio REST API](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/rest-speech-to-text-short)
 - [Daytona CLI reference](https://www.daytona.io/docs/en/tools/cli/)
+- [Daytona authentication](https://www.daytona.io/docs/en/api-keys/)
 - [Daytona Secrets](https://www.daytona.io/docs/en/secrets/)
 - [Daytona file-system operations](https://www.daytona.io/docs/file-system-operations/)
