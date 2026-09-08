@@ -196,10 +196,10 @@ spending credits on.
 The right provider depends on speed, language coverage, and data policies.
 Rough guidance for the three flagship backends:
 
-| Provider            | Default model          | Strength                                  |
-| ------------------- | ---------------------- | ----------------------------------------- |
-| OpenAI              | whisper-1              | High accuracy, broad language support     |
-| Groq                | whisper-large-v3       | Very fast inference, generous free tier   |
+| Provider            | Default model          | Strength                                   |
+| ------------------- | ---------------------- | ------------------------------------------ |
+| OpenAI              | whisper-1              | High accuracy, broad language support      |
+| Groq                | whisper-large-v3       | Very fast inference, generous free tier    |
 | Azure OpenAI        | whisper (deployment)   | Enterprise compliance, plus LLM correction |
 
 Beyond those, the `sapat/providers` directory contains implementations for
