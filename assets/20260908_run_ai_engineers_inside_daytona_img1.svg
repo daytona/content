@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#5b6470"/>
+    </marker>
+  </defs>
+  <rect width="880" height="420" fill="#f7f9fc"/>
+
+  <!-- Daytona host -->
+  <rect x="30" y="50" width="240" height="320" rx="14" fill="#ffffff" stroke="#e2662a" stroke-width="2"/>
+  <text x="150" y="85" text-anchor="middle" font-size="19" font-weight="700" fill="#e2662a">Daytona</text>
+  <text x="150" y="108" text-anchor="middle" font-size="13" fill="#5b6470">creates and manages the</text>
+  <text x="150" y="126" text-anchor="middle" font-size="13" fill="#5b6470">workspace from the repo</text>
+  <rect x="55" y="150" width="190" height="52" rx="8" fill="#fff4ec" stroke="#e2662a" stroke-width="1"/>
+  <text x="150" y="172" text-anchor="middle" font-size="13" font-weight="600" fill="#8c3f16">daytona create</text>
+  <text x="150" y="190" text-anchor="middle" font-size="12" fill="#8c3f16">--code</text>
+  <rect x="55" y="220" width="190" height="52" rx="8" fill="#fff4ec" stroke="#e2662a" stroke-width="1"/>
+  <text x="150" y="242" text-anchor="middle" font-size="13" font-weight="600" fill="#8c3f16">reads devcontainer.json</text>
+  <text x="150" y="260" text-anchor="middle" font-size="12" fill="#8c3f16">installs dependencies</text>
+  <rect x="55" y="290" width="190" height="52" rx="8" fill="#fff4ec" stroke="#e2662a" stroke-width="1"/>
+  <text x="150" y="312" text-anchor="middle" font-size="13" font-weight="600" fill="#8c3f16">opens VS Code</text>
+  <text x="150" y="330" text-anchor="middle" font-size="12" fill="#8c3f16">inside the workspace</text>
+
+  <!-- Workspace container -->
+  <rect x="330" y="50" width="250" height="320" rx="14" fill="#ffffff" stroke="#2b6cb0" stroke-width="2"/>
+  <text x="455" y="85" text-anchor="middle" font-size="19" font-weight="700" fill="#2b6cb0">Workspace</text>
+  <text x="455" y="108" text-anchor="middle" font-size="13" fill="#5b6470">one sandbox per AI engineer</text>
+  <rect x="352" y="132" width="206" height="60" rx="8" fill="#ebf4ff" stroke="#2b6cb0" stroke-width="1"/>
+  <text x="455" y="156" text-anchor="middle" font-size="14" font-weight="600" fill="#1a4e8a">Omni Engineer</text>
+  <text x="455" y="176" text-anchor="middle" font-size="12" fill="#1a4e8a">OPENROUTER_API_KEY</text>
+  <rect x="352" y="208" width="206" height="60" rx="8" fill="#ebf4ff" stroke="#2b6cb0" stroke-width="1"/>
+  <text x="455" y="232" text-anchor="middle" font-size="14" font-weight="600" fill="#1a4e8a">Claude Engineer</text>
+  <text x="455" y="252" text-anchor="middle" font-size="12" fill="#1a4e8a">ANTHROPIC_API_KEY</text>
+  <rect x="352" y="284" width="206" height="60" rx="8" fill="#ebf4ff" stroke="#2b6cb0" stroke-width="1"/>
+  <text x="455" y="308" text-anchor="middle" font-size="14" font-weight="600" fill="#1a4e8a">Web UI on :5000</text>
+  <text x="455" y="328" text-anchor="middle" font-size="12" fill="#1a4e8a">forwarded to localhost</text>
+
+  <!-- Right side -->
+  <rect x="640" y="80" width="210" height="70" rx="12" fill="#ffffff" stroke="#5b6470" stroke-width="1.5"/>
+  <text x="745" y="110" text-anchor="middle" font-size="14" font-weight="600" fill="#2d3748">Your local editor</text>
+  <text x="745" y="130" text-anchor="middle" font-size="12" fill="#5b6470">browser / VS Code</text>
+  <rect x="640" y="180" width="210" height="70" rx="12" fill="#ffffff" stroke="#5b6470" stroke-width="1.5"/>
+  <text x="745" y="210" text-anchor="middle" font-size="14" font-weight="600" fill="#2d3748">Project files</text>
+  <text x="745" y="230" text-anchor="middle" font-size="12" fill="#5b6470">edited by the agent</text>
+  <rect x="640" y="280" width="210" height="70" rx="12" fill="#ffffff" stroke="#5b6470" stroke-width="1.5"/>
+  <text x="745" y="310" text-anchor="middle" font-size="14" font-weight="600" fill="#2d3748">LLM APIs</text>
+  <text x="745" y="330" text-anchor="middle" font-size="12" fill="#5b6470">OpenRouter / Anthropic</text>
+
+  <line x1="270" y1="210" x2="322" y2="210" stroke="#5b6470" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="580" y1="162" x2="632" y2="120" stroke="#5b6470" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="580" y1="238" x2="632" y2="215" stroke="#5b6470" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="580" y1="314" x2="632" y2="315" stroke="#5b6470" stroke-width="2" marker-end="url(#arrow)"/>
+</svg>
