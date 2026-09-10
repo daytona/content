@@ -120,11 +120,12 @@ make silent environment differences easier to spot when two runs disagree.
 
 The provider is in the companion
 [Sapat implementation PR](https://github.com/nibzard/sapat/pull/78). Install
-its signed commit rather than a moving branch:
+its pinned commit, which includes provider packaging and source-preservation
+fixes, rather than a moving branch:
 
 ```bash
 python -m pip install \
-  "sapat[sherpa_onnx] @ git+https://github.com/nwinkelman2/sapat.git@69c7cb5207d7256fa0a570556703b98a7394cdf0"
+  "sapat[sherpa_onnx] @ git+https://github.com/nwinkelman2/sapat.git@7c33d9022ce4f00d7d47c0b9ebf774b6159bd529"
 
 python -m pip show sapat sherpa-onnx numpy
 python -m pip freeze > evidence/python-packages.txt
@@ -229,14 +230,21 @@ sapat inputs/sample-en.mp3 \
 
 Sapat converts the MP3 to mono 16-bit PCM WAV at 16 kHz, the provider loads the
 declared ONNX model and token vocabulary, sherpa-onnx decodes the waveform in
-the workspace, and Sapat writes `inputs/sample-en.txt`. The temporary WAV is
-removed after a successful run.
+the workspace, and Sapat writes `inputs/sample-en.txt`. Conversion uses a private
+temporary directory that is removed after processing, including when conversion,
+transcription, correction, or output writing fails.
 
-Use MP3 or MP4 source media for this walkthrough. The current Sapat processing
-path treats the provider-preferred same-stem WAV as temporary, so passing a
-valuable WAV directly can cause that source path to be removed after the text
-is written. Keep original media backed up until that independent Sapat cleanup
-behavior is changed upstream.
+The pinned revision preserves the source recording and any existing same-stem
+WAV file. It also converts direct WAV input to the required channel count and
+sample format, so a stereo WAV can follow the same workflow. Older revisions
+used the same-stem WAV path as temporary storage; use the pinned revision above
+to avoid that source-file deletion bug.
+
+Confirm that the source still matches the checksum recorded before the run:
+
+```bash
+sha256sum --check evidence/input.sha256
+```
 
 ## Validate the transcript and the offline boundary
 
@@ -292,9 +300,10 @@ imported.
 quotes accidentally copied into the value. The provider fails before inference
 when any required model member is empty or absent.
 
-**The WAV is rejected:** Let Sapat convert an MP3 or MP4. The provider requires
-mono, 16-bit PCM WAV input. A `.wav` extension does not guarantee that channel
-count, sample width, or container contents are correct.
+**The WAV is rejected:** Use the pinned Sapat CLI so its conversion step prepares
+mono, 16-bit PCM WAV input. If calling the provider directly, convert the audio
+first. A `.wav` extension does not guarantee that channel count, sample width,
+or container contents are correct.
 
 **CUDA fails or is unexpectedly slow:** Restore
 `SHERPA_ONNX_EXECUTION_PROVIDER=cpu` and establish a baseline. A provider name
