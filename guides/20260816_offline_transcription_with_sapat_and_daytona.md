@@ -27,7 +27,7 @@ API. You will create the workspace, install the local provider, transcribe a
 video, tune the Whisper settings, and validate the output in a way another
 developer can repeat.
 
-![Offline transcription workflow](assets/20260816_offline_transcription_sapat_daytona_architecture.svg)
+![Offline transcription workflow](/assets/20260816_offline_transcription_with_sapat_and_daytona_img1.png)
 
 ## TL;DR
 
