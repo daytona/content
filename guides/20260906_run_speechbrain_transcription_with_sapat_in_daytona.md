@@ -34,7 +34,8 @@ assets. The workflow is offline-capable only after those assets are cached.
 - No API key is required. Network access can still be required on the first run
   while SpeechBrain obtains model assets.
 - Sapat converts an input file to 16 kHz mono WAV, calls SpeechBrain locally,
-  writes a same-stem `.txt` file, and removes the temporary WAV.
+  writes a new same-stem `.txt` file without overwriting existing text, and
+  removes its private temporary WAV.
 
 ![SpeechBrain transcription workflow](assets/20260906_run_speechbrain_transcription_with_sapat_in_daytona_workflow.svg)
 
@@ -94,12 +95,12 @@ files.
 At the time of writing, the provider is in the companion
 [Sapat implementation PR](https://github.com/nibzard/sapat/pull/77), not the
 upstream default branch. Install the contributor branch at commit
-`4eef5131cd1aefd1d6aa064d4b8962c3ce720018` so that rebuilding the workspace
+`3881d2b1fa1b00150ce8d152375f9014cd4f68d7` so that rebuilding the workspace
 does not silently follow later branch changes:
 
 ```bash
 python -m pip install \
-  "sapat[speechbrain] @ git+https://github.com/franklincg/sapat.git@4eef5131cd1aefd1d6aa064d4b8962c3ce720018"
+  "sapat[speechbrain] @ git+https://github.com/franklincg/sapat.git@3881d2b1fa1b00150ce8d152375f9014cd4f68d7"
 ```
 
 The `speechbrain` extra installs SpeechBrain alongside Sapat. It does not add an
@@ -215,14 +216,20 @@ sapat samples/english-speech.mp3 \
 ```
 
 The CLI displays the selected provider, model, and language. It converts the
-MP3 to `samples/english-speech.wav` as 16 kHz, mono, signed 16-bit audio;
-SpeechBrain transcribes that WAV locally; Sapat writes
-`samples/english-speech.txt`; and the temporary WAV is removed.
+MP3 to a WAV in a private temporary directory as 16 kHz, mono, signed 16-bit
+audio; SpeechBrain transcribes that WAV locally; Sapat creates
+`samples/english-speech.txt`; and its temporary directory is removed, including
+on errors. The original input and any neighboring same-stem WAV are preserved.
 
-Avoid passing a WAV input directly in this implementation, and ensure there is
-no valuable same-stem WAV beside an MP3 or MP4 input. Sapat treats the
-provider-preferred WAV path as temporary and removes it after processing. Also
-note that the SpeechBrain provider currently ignores `language`, transcription
+The pinned revision also accepts WAV inputs without deleting them. It refuses
+to overwrite an existing transcript (including a symlink or directory at that
+path), so preserve or rename an earlier `.txt` before repeating a run. A file
+created concurrently during inference is also protected by exclusive creation.
+A disk/write failure may leave a new partial transcript; inspect that file before
+retrying rather than treating its existence as success. A transcript collision
+raises an error and stops the current batch.
+
+Note that the SpeechBrain provider currently ignores `language`, transcription
 prompt, and temperature values. `--language en` documents intent but does not
 alter this model. `--correct` is unsupported for this provider and produces a
 warning rather than an LLM-corrected transcript.
@@ -249,16 +256,21 @@ sha256sum samples/english-speech.txt
 For meaningful accuracy validation, prepare a trusted reference transcript and
 compare normalized output using word error rate or a documented manual rubric.
 Run the same audio twice with the same frozen environment, model cache, device,
-and command, then compare transcript hashes. Matching hashes demonstrate repeat
-output for that setup; they do not prove accuracy.
+and command, preserving and moving the first transcript to a different filename
+before the second run. Then compare transcript hashes. Matching hashes demonstrate
+repeat output for that setup; they do not prove accuracy.
 
-The companion change was also validated at the code level. Its targeted
-provider tests passed 18/18. Those tests mock `EncoderDecoderASR`,
-`from_hparams`, and `transcribe_file`, so they verify provider configuration,
-argument flow, output handling, and errors without downloading model weights.
-The full local suite passed 193 tests and had one unrelated, pre-existing
-Windows WhisperX path-parsing failure. That result is useful regression context,
-not evidence that a real model download or every hardware path works.
+The pinned companion revision passed 206 tests in a Linux Python 3.12 environment,
+including 18 mocked SpeechBrain provider tests and 12 file-preservation tests.
+The latter include real `ffmpeg` conversion of generated WAV and MP3 audio,
+while transcription is still simulated. These checks verify input preservation,
+transcript collisions, temporary-file cleanup, and conversion format, not real
+SpeechBrain recognition accuracy. The built package includes the provider
+subpackages; the earlier package configuration omitted them.
+
+A full model download and real SpeechBrain inference were not validated in this
+revision. No Daytona workspace run or Windows regression run is claimed. Use the
+checks above to validate the selected model and actual target environment.
 
 ## Privacy and reproducibility boundaries
 
